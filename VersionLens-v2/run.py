@@ -10,7 +10,8 @@ tempfile.tempdir=str(tmp)
 def seed():
     rows=json.loads(Path('data/source_manifest.json').read_text('utf8'))
     for row in rows:
-        if hashlib.sha256(Path(row['path']).read_bytes()).hexdigest()!=row['sha256']:
+        rel = row['path'].replace('\\', '/')
+        if hashlib.sha256(Path(rel).read_bytes()).hexdigest()!=row['sha256']:
             raise RuntimeError('Snapshot mismatch: '+row['path'])
     subprocess.run([sys.executable,'backend/scripts/ingest_sources.py'],check=True)
 

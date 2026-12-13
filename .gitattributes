@@ -1,0 +1,2 @@
+VersionLens-v2/data/sources/* -text
+VersionLens-v2/gpt-integration/upstream/* -text

@@ -64,7 +64,7 @@ def main() -> int:
             version = match.group(1)
         if not product:
             product = PRODUCT
-        path = PROJECT_ROOT / entry["path"]
+        path = PROJECT_ROOT / entry["path"].replace("\\", "/")
         if not path.exists():
             print(f"skip (missing file): {path}")
             skipped += 1
