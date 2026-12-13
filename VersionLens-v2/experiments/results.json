@@ -1,0 +1,1355 @@
+{
+  "model": "extractive",
+  "calls": 0,
+  "cost": 0,
+  "top_k": 6,
+  "sha256": {
+    "experiments\\public.json": "4ecbbf937d6fd5b0dc39355ec1439cf927cc1e25e0f2457f00ee8ee8979253c5",
+    "data\\source_manifest.json": "eea9cf63cfef661957572866980a30ecdbf5bf92924e93fad05c4188b1bcaf8e",
+    "backend\\core\\answer.py": "2e836b7ff6898c8ad858cafb12d49c3fdc81435fdd6bbcf70a5020ddf291eb31",
+    "backend\\core\\config.py": "254ed4f1aec4811e4d1ac40e14c81b0b1abaccc4f41b14252cb210a6033e5a23",
+    "backend\\core\\db.py": "326a12e2e51fcc5d4c78e3719b5f82694555be897e0f790cbf99892bb64f4756",
+    "backend\\core\\facts.py": "06ebcee5179bddc69d1a24e455ab78ed41ac3f57970d15e4bc7b6e9b0a818cbf",
+    "backend\\core\\ingest.py": "919a19c559dbf4b3c62c4a2d4ac6108e2300f4698939598bbad11c194c55e599",
+    "backend\\core\\local_model.py": "e8ccad3da21d281388721ea782c188d13e0bf24681866950c94fb9aca46952df",
+    "backend\\core\\model.py": "332a6c62de2bb0fd0b4304a44609bd113fe4afe2ae0f440a4f798221001d46b2",
+    "backend\\core\\retrieval.py": "c7014174d6ad6c6059bfeb75ba81f054de9d62ce7396dd3fcf67a9565264bbf5",
+    "backend\\core\\textutil.py": "d344fd969f5db247989cbbed3d5b366ec85a1f21c9b949fd2f730b4a170780b6"
+  },
+  "results": {
+    "A": {
+      "summary": {
+        "correct": 2,
+        "total": 8,
+        "version": [
+          0,
+          5
+        ],
+        "conflict_tp_fp_fn": [
+          0,
+          0,
+          1
+        ],
+        "precision": null,
+        "recall": 0.0,
+        "quoted": [
+          6,
+          6
+        ],
+        "refused": 2,
+        "follow": 0,
+        "mean_task_ms": 3024.58
+      },
+      "rows": [
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_77ff3ea897474d43",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.11):\n\ndistutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_378e059122794605",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_fb30a97a52f04feb",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "The last version of Python that provided the distutils module was Python 3.11 .",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_4ff434ddd27c44a1",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "support for declaring project dependencies additional mechanisms for configuring which files to include in source releases (including plugins for integration with version control systems) the ability to declare project “entry points”, which can be used as the basis for application plugin systems the ability to automatically generate Windows command line executables at installation time rather than needing to prebuild them consistent behaviour across all supported Python versions The recommended pip installer runs all setup.py scripts with setuptools , even if the script itself only imports...",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_52e51cc62e5c4eff",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "For the benefits of packaging tool authors and users seeking a deeper understanding of the details of the current packaging and distribution system, the legacy distutils based user documentation and API reference remain available: Installing Python Modules (Legacy version) Distributing Python Modules (Legacy version)",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 2838.87
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_f5d03f241e594459",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.11):\n\ndistutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_5702ce40dbdd493f",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_5feb58f05c9f482f",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "The last version of Python that provided the distutils module was Python 3.11 .",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_63534df60b734cfb",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "support for declaring project dependencies additional mechanisms for configuring which files to include in source releases (including plugins for integration with version control systems) the ability to declare project “entry points”, which can be used as the basis for application plugin systems the ability to automatically generate Windows command line executables at installation time rather than needing to prebuild them consistent behaviour across all supported Python versions The recommended pip installer runs all setup.py scripts with setuptools , even if the script itself only imports...",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_3073a206fc0448c5",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "For the benefits of packaging tool authors and users seeking a deeper understanding of the details of the current packaging and distribution system, the legacy distutils based user documentation and API reference remain available: Installing Python Modules (Legacy version) Distributing Python Modules (Legacy version)",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 2870.93
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_da690280a03d4047",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\ntimeout ( float ) – How many seconds the connection should wait before raising an OperationalError when a table is locked. If another connection opens a transaction to modify a table, that table will be locked until the transaction is committed. Default five seconds.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_a918ab4e86eb4d09",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "timeout ( float ) – How many seconds the connection should wait before raising an OperationalError when a table is locked. If another connection opens a transaction to modify a table, that table will be locked until the transaction is committed. Default five seconds.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_40bb154e74724371",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "The following Python types can thus be sent to SQLite without any problem: Python type SQLite type None NULL int INTEGER float REAL str TEXT bytes BLOB This is how SQLite types are converted to Python types by default: depends on text_factory , str by default The type system of the sqlite3 module is extensible in two ways: you can store additional Python types in an SQLite database via object adapters , and you can let the sqlite3 module convert SQLite types to Python types via converters .",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_477706e978ce47f3",
+                  "document_id": "doc_b396c9d0e4594d3a",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "Coroutines and Tasks",
+                  "text": "Signature: asyncio.timeout_at(when)",
+                  "source_url": "https://docs.python.org/3.11/library/asyncio-task.html"
+                },
+                {
+                  "id": "ev_f58c7dfa03b24027",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "connect ( database , timeout = 5.0 , detect_types = 0 , isolation_level = 'DEFERRED' , check_same_thread = True , factory = sqlite3.Connection , cached_statements = 128 , uri = False , * , autocommit = sqlite3.LEGACY_TRANSACTION_CONTROL )",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 2913.64
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_6352be9ad1dc49fa",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\ntimeout ( float ) – How many seconds the connection should wait before raising an OperationalError when a table is locked. If another connection opens a transaction to modify a table, that table will be locked until the transaction is committed. Default five seconds.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_d18c6a6a8ef54ee9",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "timeout ( float ) – How many seconds the connection should wait before raising an OperationalError when a table is locked. If another connection opens a transaction to modify a table, that table will be locked until the transaction is committed. Default five seconds.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_29936c7933b44603",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "The following Python types can thus be sent to SQLite without any problem: Python type SQLite type None NULL int INTEGER float REAL str TEXT bytes BLOB This is how SQLite types are converted to Python types by default: depends on text_factory , str by default The type system of the sqlite3 module is extensible in two ways: you can store additional Python types in an SQLite database via object adapters , and you can let the sqlite3 module convert SQLite types to Python types via converters .",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_ad938ee040784a79",
+                  "document_id": "doc_b396c9d0e4594d3a",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "Coroutines and Tasks",
+                  "text": "Signature: asyncio.timeout_at(when)",
+                  "source_url": "https://docs.python.org/3.11/library/asyncio-task.html"
+                },
+                {
+                  "id": "ev_faa4ebd90ed04183",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "connect ( database , timeout = 5.0 , detect_types = 0 , isolation_level = 'DEFERRED' , check_same_thread = True , factory = sqlite3.Connection , cached_statements = 128 , uri = False , * , autocommit = sqlite3.LEGACY_TRANSACTION_CONTROL )",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 3346.74
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_85474321c1a24c79",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\ncached_statements ( int ) – The number of statements that sqlite3 should internally cache for this connection, to avoid parsing overhead. By default, 128 statements.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_12748c1245a44ab4",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "cached_statements ( int ) – The number of statements that sqlite3 should internally cache for this connection, to avoid parsing overhead. By default, 128 statements.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_12e554c1bedd44b1",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "cached_statements ( int ) – The number of statements that sqlite3 should internally cache for this connection, to avoid parsing overhead.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_51b8cff6a92e446b",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False)",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_50e27fad726b447f",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False, *, autocommit=sqlite3.LEGACY_TRANSACTION_CONTROL)",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 3746.75
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_412f9a25cc744993",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.11):\n\ndistutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_105be5eb3e174ece",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_060c1c38537245dc",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "The last version of Python that provided the distutils module was Python 3.11 .",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_0813b41b899f4eb6",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "support for declaring project dependencies additional mechanisms for configuring which files to include in source releases (including plugins for integration with version control systems) the ability to declare project “entry points”, which can be used as the basis for application plugin systems the ability to automatically generate Windows command line executables at installation time rather than needing to prebuild them consistent behaviour across all supported Python versions The recommended pip installer runs all setup.py scripts with setuptools , even if the script itself only imports...",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_33eb8ae033bd4de8",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "For the benefits of packaging tool authors and users seeking a deeper understanding of the details of the current packaging and distribution system, the legacy distutils based user documentation and API reference remain available: Installing Python Modules (Legacy version) Distributing Python Modules (Legacy version)",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 4621.44
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_04ce2c71a3834ae0",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.11 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 1910.79
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_f141480a98d041b2",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.12 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 1947.51
+            }
+          ]
+        }
+      ]
+    },
+    "B": {
+      "summary": {
+        "correct": 7,
+        "total": 8,
+        "version": [
+          5,
+          5
+        ],
+        "conflict_tp_fp_fn": [
+          0,
+          0,
+          1
+        ],
+        "precision": null,
+        "recall": 0.0,
+        "quoted": [
+          6,
+          6
+        ],
+        "refused": 2,
+        "follow": 0,
+        "mean_task_ms": 195.64
+      },
+      "rows": [
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_87d766ccc9b44235",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.11):\n\ndistutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_aad2a52152ea47ef",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_035ce1fb30b142cb",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "support for declaring project dependencies additional mechanisms for configuring which files to include in source releases (including plugins for integration with version control systems) the ability to declare project “entry points”, which can be used as the basis for application plugin systems the ability to automatically generate Windows command line executables at installation time rather than needing to prebuild them consistent behaviour across all supported Python versions The recommended pip installer runs all setup.py scripts with setuptools , even if the script itself only imports...",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_cde3a71a06e64ff0",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "For the benefits of packaging tool authors and users seeking a deeper understanding of the details of the current packaging and distribution system, the legacy distutils based user documentation and API reference remain available: Installing Python Modules (Legacy version) Distributing Python Modules (Legacy version)",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_bb1825a487fd40ec",
+                  "document_id": "doc_370ef9efeb1446a6",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Fractional hours and minutes are not supported.",
+                  "source_url": "https://docs.python.org/3.11/library/datetime.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 558.65
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_d5c4c12d77ca4432",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.12):\n\ndistutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_ef8354251c474a53",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_a9b45f2d7f244720",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Fractional hours and minutes are not supported.",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                },
+                {
+                  "id": "ev_c5f9cdceb8d1488a",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Ordinal dates are not currently supported ( YYYY-OOO ).",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                },
+                {
+                  "id": "ev_92d367b9da4a4717",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Changed in version 3.3: Raise OverflowError instead of ValueError if the timestamp is out of the range of values supported by the platform C localtime() function.",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 784.53
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_21359da93a014d76",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\ntimeout ( float ) – How many seconds the connection should wait before raising an OperationalError when a table is locked. If another connection opens a transaction to modify a table, that table will be locked until the transaction is committed. Default five seconds.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_c1f9ed477d8a4329",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "timeout ( float ) – How many seconds the connection should wait before raising an OperationalError when a table is locked. If another connection opens a transaction to modify a table, that table will be locked until the transaction is committed. Default five seconds.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_f1e7a383662b4197",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "The following Python types can thus be sent to SQLite without any problem: Python type SQLite type None NULL int INTEGER float REAL str TEXT bytes BLOB This is how SQLite types are converted to Python types by default: depends on text_factory , str by default The type system of the sqlite3 module is extensible in two ways: you can store additional Python types in an SQLite database via object adapters , and you can let the sqlite3 module convert SQLite types to Python types via converters .",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_6345bedced7f4daa",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False)",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_823d7f0f0ef9486f",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "The default converters are registered under the name “date” for datetime.date and under the name “timestamp” for datetime.datetime .",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 44.59
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_014c277c4933443b",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\ntimeout ( float ) – How many seconds the connection should wait before raising an OperationalError when a table is locked. If another connection opens a transaction to modify a table, that table will be locked until the transaction is committed. Default five seconds.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_07c1b41845eb4c48",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "timeout ( float ) – How many seconds the connection should wait before raising an OperationalError when a table is locked. If another connection opens a transaction to modify a table, that table will be locked until the transaction is committed. Default five seconds.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_3897b6c4ba5f4e1a",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "The following Python types can thus be sent to SQLite without any problem: Python type SQLite type None NULL int INTEGER float REAL str TEXT bytes BLOB This is how SQLite types are converted to Python types by default: depends on text_factory , str by default The type system of the sqlite3 module is extensible in two ways: you can store additional Python types in an SQLite database via object adapters , and you can let the sqlite3 module convert SQLite types to Python types via converters .",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_1d30663fc0da4f1e",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False, *, autocommit=sqlite3.LEGACY_TRANSACTION_CONTROL)",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_71ffe5a6dccb44cb",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "connect ( database , timeout = 5.0 , detect_types = 0 , isolation_level = 'DEFERRED' , check_same_thread = True , factory = sqlite3.Connection , cached_statements = 128 , uri = False , * , autocommit = sqlite3.LEGACY_TRANSACTION_CONTROL )",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 44.88
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_65b5b98f5bba4953",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\ncached_statements ( int ) – The number of statements that sqlite3 should internally cache for this connection, to avoid parsing overhead. By default, 128 statements.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_c16d1e89c13b4f64",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "cached_statements ( int ) – The number of statements that sqlite3 should internally cache for this connection, to avoid parsing overhead. By default, 128 statements.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_9b67757d123a4b3c",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False, *, autocommit=sqlite3.LEGACY_TRANSACTION_CONTROL)",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_f84da29209a14599",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "connect ( database , timeout = 5.0 , detect_types = 0 , isolation_level = 'DEFERRED' , check_same_thread = True , factory = sqlite3.Connection , cached_statements = 128 , uri = False , * , autocommit = sqlite3.LEGACY_TRANSACTION_CONTROL )",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_3056e5d828fe47e2",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "For other statements, after executemany() or executescript() , or if the insertion failed, the value of lastrowid is left unchanged.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 43.24
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_b88afb8eaf6242d4",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.12):\n\ndistutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_f14193fc577643d0",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_8555908e4fdd486e",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Fractional hours and minutes are not supported.",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                },
+                {
+                  "id": "ev_e516753d15274373",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Ordinal dates are not currently supported ( YYYY-OOO ).",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                },
+                {
+                  "id": "ev_72c7ec4f2e6e4341",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Changed in version 3.3: Raise OverflowError instead of ValueError if the timestamp is out of the range of values supported by the platform C localtime() function.",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 46.47
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_a93f7326747b4efb",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.11 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 20.22
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_910276bb870845d1",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.12 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 22.55
+            }
+          ]
+        }
+      ]
+    },
+    "C": {
+      "summary": {
+        "correct": 8,
+        "total": 8,
+        "version": [
+          5,
+          5
+        ],
+        "conflict_tp_fp_fn": [
+          1,
+          0,
+          0
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "quoted": [
+          6,
+          6
+        ],
+        "refused": 2,
+        "follow": 1,
+        "mean_task_ms": 139.77
+      },
+      "rows": [
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_3cc03ea60b4448b9",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.11):\n\ndistutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_6df1f4b89a6b4fc5",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_c0a804da464d435c",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "support for declaring project dependencies additional mechanisms for configuring which files to include in source releases (including plugins for integration with version control systems) the ability to declare project “entry points”, which can be used as the basis for application plugin systems the ability to automatically generate Windows command line executables at installation time rather than needing to prebuild them consistent behaviour across all supported Python versions The recommended pip installer runs all setup.py scripts with setuptools , even if the script itself only imports...",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_a39779e39437406b",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "For the benefits of packaging tool authors and users seeking a deeper understanding of the details of the current packaging and distribution system, the legacy distutils based user documentation and API reference remain available: Installing Python Modules (Legacy version) Distributing Python Modules (Legacy version)",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_341e7f76b2dc4536",
+                  "document_id": "doc_370ef9efeb1446a6",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Fractional hours and minutes are not supported.",
+                  "source_url": "https://docs.python.org/3.11/library/datetime.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 35.83
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_f0237a3ed7644849",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.12):\n\ndistutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_7de5f2366f0d46f7",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_56ce80220d7849b1",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Fractional hours and minutes are not supported.",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                },
+                {
+                  "id": "ev_1607cde520eb417f",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Ordinal dates are not currently supported ( YYYY-OOO ).",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                },
+                {
+                  "id": "ev_4148501af684402a",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Changed in version 3.3: Raise OverflowError instead of ValueError if the timestamp is out of the range of values supported by the platform C localtime() function.",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 40.83
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_49357a33cbea438a",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\ntimeout ( float ) – How many seconds the connection should wait before raising an OperationalError when a table is locked. If another connection opens a transaction to modify a table, that table will be locked until the transaction is committed. Default five seconds.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_355f7c6dcaa54256",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "timeout ( float ) – How many seconds the connection should wait before raising an OperationalError when a table is locked. If another connection opens a transaction to modify a table, that table will be locked until the transaction is committed. Default five seconds.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_1d4bc83a1c3b4c87",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "The following Python types can thus be sent to SQLite without any problem: Python type SQLite type None NULL int INTEGER float REAL str TEXT bytes BLOB This is how SQLite types are converted to Python types by default: depends on text_factory , str by default The type system of the sqlite3 module is extensible in two ways: you can store additional Python types in an SQLite database via object adapters , and you can let the sqlite3 module convert SQLite types to Python types via converters .",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_b23df58dc3184b4f",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False)",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_22ea317e44db477f",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "The default converters are registered under the name “date” for datetime.date and under the name “timestamp” for datetime.datetime .",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 40.73
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_27026eaf65cd4ec4",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\ntimeout ( float ) – How many seconds the connection should wait before raising an OperationalError when a table is locked. If another connection opens a transaction to modify a table, that table will be locked until the transaction is committed. Default five seconds.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_2f8816718daf4179",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "timeout ( float ) – How many seconds the connection should wait before raising an OperationalError when a table is locked. If another connection opens a transaction to modify a table, that table will be locked until the transaction is committed. Default five seconds.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_3750077abb7d449e",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "The following Python types can thus be sent to SQLite without any problem: Python type SQLite type None NULL int INTEGER float REAL str TEXT bytes BLOB This is how SQLite types are converted to Python types by default: depends on text_factory , str by default The type system of the sqlite3 module is extensible in two ways: you can store additional Python types in an SQLite database via object adapters , and you can let the sqlite3 module convert SQLite types to Python types via converters .",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_cfa0967be4a341c0",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False, *, autocommit=sqlite3.LEGACY_TRANSACTION_CONTROL)",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_8a1f556afd7f4329",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "connect ( database , timeout = 5.0 , detect_types = 0 , isolation_level = 'DEFERRED' , check_same_thread = True , factory = sqlite3.Connection , cached_statements = 128 , uri = False , * , autocommit = sqlite3.LEGACY_TRANSACTION_CONTROL )",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 39.28
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_c8cb50ceed9e4c27",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\ncached_statements ( int ) – The number of statements that sqlite3 should internally cache for this connection, to avoid parsing overhead. By default, 128 statements.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_fc8e0add656148f4",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "cached_statements ( int ) – The number of statements that sqlite3 should internally cache for this connection, to avoid parsing overhead. By default, 128 statements.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_7a3faaf7dbda434f",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False, *, autocommit=sqlite3.LEGACY_TRANSACTION_CONTROL)",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_196316e0e4684fb5",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "connect ( database , timeout = 5.0 , detect_types = 0 , isolation_level = 'DEFERRED' , check_same_thread = True , factory = sqlite3.Connection , cached_statements = 128 , uri = False , * , autocommit = sqlite3.LEGACY_TRANSACTION_CONTROL )",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_646624eec6414d21",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "For other statements, after executemany() or executescript() , or if the insertion failed, the value of lastrowid is left unchanged.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 36.07
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_e5ef97287d3c41fc",
+              "status": "clarify",
+              "answer": "The answer differs between versions (Python: 3.11, 3.12). Pick the version you mean and I will answer strictly from that version's evidence.",
+              "product": "Python",
+              "version": null,
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_2c7559494cc84af5",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "In particular, setuptools is an enhanced alternative to distutils that provides:",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_5e0a9bb84f184c1f",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "The last version of Python that provided the distutils module was Python 3.11 .",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_51e308dda7084981",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Fractional hours and minutes are not supported.",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                },
+                {
+                  "id": "ev_5bee6e32ae6d4154",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "support for declaring project dependencies additional mechanisms for configuring which files to include in source releases (including plugins for integration with version control systems) the ability to declare project “entry points”, which can be used as the basis for application plugin systems the ability to automatically generate Windows command line executables at installation time rather than needing to prebuild them consistent behaviour across all supported Python versions The recommended pip installer runs all setup.py scripts with setuptools , even if the script itself only imports...",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                }
+              ],
+              "conflicts": [
+                {
+                  "type": "support",
+                  "description": "support fact 'distutils' has different values: deprecated (3.11, distutils — Building and installing Python modules); removed (3.12, distutils — Building and installing Python modules); unsupported (3.12, distutils — Building and installing Python modules)",
+                  "evidence_ids": [
+                    "ev_2c7559494cc84af5",
+                    "ev_5e0a9bb84f184c1f"
+                  ]
+                }
+              ],
+              "mode": "extractive",
+              "ms": 842.08
+            },
+            {
+              "request_id": "req_c608db467bdd48d0",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.12):\n\ndistutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_05cf2ec3d4734cc1",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_088caba006a94aeb",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Fractional hours and minutes are not supported.",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                },
+                {
+                  "id": "ev_18d85d79cdd546e5",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Ordinal dates are not currently supported ( YYYY-OOO ).",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                },
+                {
+                  "id": "ev_9f4dee3675394c17",
+                  "document_id": "doc_ad5534b435b24903",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "datetime — Basic date and time types",
+                  "text": "Changed in version 3.3: Raise OverflowError instead of ValueError if the timestamp is out of the range of values supported by the platform C localtime() function.",
+                  "source_url": "https://docs.python.org/3.12/library/datetime.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 42.82
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_d9c69401ad724901",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.11 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 19.32
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_262fc7b17792423e",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.12 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 21.23
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

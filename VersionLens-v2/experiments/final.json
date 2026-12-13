@@ -1,0 +1,9 @@
+﻿[
+ ["What does iterdump return?", "3.11", "sql source code", null],
+ ["What does iterdump return?", "3.12", "sql source code", null],
+ ["What is the default value of check_same_thread?", "3.12", "true", null],
+ ["What is the default value of check_same_thread?", "3.11", "true", null],
+ ["Is distutils still available?", null, "deprecated", "3.11"],
+ ["What is the orbital period of Mars?", "3.12", null, null],
+ ["What is the capital of Norway?", "3.11", null, null]
+]

@@ -1,0 +1,412 @@
+[
+  {
+    "id": "BL-01",
+    "category": "paraphrase_param_en",
+    "product": "Python",
+    "version": "3.11",
+    "question": "Can I pass autocommit=True to sqlite3.connect()?",
+    "expected_status": "answered",
+    "expected_phrase": "no",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-02",
+    "category": "paraphrase_param_en",
+    "product": "Python",
+    "version": "3.12",
+    "question": "Is passing autocommit=False allowed when calling sqlite3.connect()?",
+    "expected_status": "answered",
+    "expected_phrase": "yes",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-03",
+    "category": "paraphrase_param_zh",
+    "product": "Python",
+    "version": "3.11",
+    "question": "sqlite3.connect 能传 autocommit 吗？",
+    "expected_status": "answered",
+    "expected_phrase": "不支持",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-04",
+    "category": "paraphrase_param_zh",
+    "product": "Python",
+    "version": "3.12",
+    "question": "调用 sqlite3.connect 时可以传 autocommit=True 吗？",
+    "expected_status": "answered",
+    "expected_phrase": "支持",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-05",
+    "category": "paraphrase_param_zh",
+    "product": "Python",
+    "version": "3.11",
+    "question": "Path.glob 支不支持 case_sensitive？",
+    "expected_status": "answered",
+    "expected_phrase": "不支持",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-06",
+    "category": "paraphrase_param_zh",
+    "product": "Python",
+    "version": "3.12",
+    "question": "Path.glob 可以传 case_sensitive=False 吗？",
+    "expected_status": "answered",
+    "expected_phrase": "支持",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-07",
+    "category": "paraphrase_param_en",
+    "product": "Python",
+    "version": "3.12",
+    "question": "Is eager_start valid in asyncio.Task()?",
+    "expected_status": "answered",
+    "expected_phrase": "yes",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-08",
+    "category": "paraphrase_param_en",
+    "product": "Python",
+    "version": "3.11",
+    "question": "Can I use eager_start=True with asyncio.Task()?",
+    "expected_status": "answered",
+    "expected_phrase": "no",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-09",
+    "category": "paraphrase_param_en",
+    "product": "NumPy",
+    "version": "1.26",
+    "question": "Can I pass copy=False to numpy.asarray()?",
+    "expected_status": "answered",
+    "expected_phrase": "no",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-10",
+    "category": "paraphrase_param_en",
+    "product": "NumPy",
+    "version": "2.0",
+    "question": "Does numpy.asarray allow specifying device='cpu'?",
+    "expected_status": "answered",
+    "expected_phrase": "yes",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-11",
+    "category": "paraphrase_param_zh",
+    "product": "NumPy",
+    "version": "2.0",
+    "question": "numpy.asarray 能传 copy 吗？",
+    "expected_status": "answered",
+    "expected_phrase": "支持",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-12",
+    "category": "paraphrase_param_zh",
+    "product": "NumPy",
+    "version": "1.26",
+    "question": "numpy.asarray 支不支持 device？",
+    "expected_status": "answered",
+    "expected_phrase": "不支持",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-13",
+    "category": "paraphrase_param_en",
+    "product": "Python",
+    "version": "3.13",
+    "question": "Can I supply newline='\\n' to Path.read_text()?",
+    "expected_status": "answered",
+    "expected_phrase": "yes",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-14",
+    "category": "paraphrase_param_en",
+    "product": "Python",
+    "version": "3.12",
+    "question": "Is newline accepted by Path.read_text()?",
+    "expected_status": "answered",
+    "expected_phrase": "no",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-15",
+    "category": "paraphrase_param_en",
+    "product": "Python",
+    "version": "3.13",
+    "question": "Can I pass filter to sqlite3.Connection.iterdump()?",
+    "expected_status": "answered",
+    "expected_phrase": "yes",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-16",
+    "category": "paraphrase_param_en",
+    "product": "Python",
+    "version": "3.12",
+    "question": "Will sqlite3.Connection.iterdump accept filter='users'?",
+    "expected_status": "answered",
+    "expected_phrase": "no",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-17",
+    "category": "paraphrase_param_trap",
+    "product": "Python",
+    "version": "3.13",
+    "question": "Can I pass retry_count=3 to sqlite3.connect()?",
+    "expected_status": "answered",
+    "expected_phrase": "no",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-18",
+    "category": "paraphrase_param_trap",
+    "product": "NumPy",
+    "version": "2.0",
+    "question": "numpy.array 能传 gpu=True 吗？",
+    "expected_status": "answered",
+    "expected_phrase": "不支持",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-19",
+    "category": "paraphrase_param_trap",
+    "product": "Python",
+    "version": "3.12",
+    "question": "Path.rglob 有没有 max_files？",
+    "expected_status": "answered",
+    "expected_phrase": "不支持",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-20",
+    "category": "paraphrase_param_trap",
+    "product": "Python",
+    "version": "3.13",
+    "question": "Is priority=5 allowed in asyncio.Task()?",
+    "expected_status": "answered",
+    "expected_phrase": "no",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-21",
+    "category": "paraphrase_conflict",
+    "product": "Python",
+    "version": null,
+    "question": "Can I pass autocommit=True to sqlite3.connect()?",
+    "expected_status": "clarify",
+    "expected_phrase": "yes",
+    "follow_version": "3.12",
+    "expect_conflict": true
+  },
+  {
+    "id": "BL-22",
+    "category": "paraphrase_conflict",
+    "product": "Python",
+    "version": null,
+    "question": "sqlite3.connect 能不能传 autocommit？",
+    "expected_status": "clarify",
+    "expected_phrase": "不支持",
+    "follow_version": "3.11",
+    "expect_conflict": true
+  },
+  {
+    "id": "BL-23",
+    "category": "paraphrase_conflict",
+    "product": "Python",
+    "version": null,
+    "question": "Path.glob 可以用 case_sensitive=False 吗？",
+    "expected_status": "clarify",
+    "expected_phrase": "支持",
+    "follow_version": "3.12",
+    "expect_conflict": true
+  },
+  {
+    "id": "BL-24",
+    "category": "paraphrase_conflict",
+    "product": "Python",
+    "version": null,
+    "question": "Can I use recurse_symlinks=True in Path.rglob()?",
+    "expected_status": "clarify",
+    "expected_phrase": "yes",
+    "follow_version": "3.13",
+    "expect_conflict": true
+  },
+  {
+    "id": "BL-25",
+    "category": "paraphrase_conflict",
+    "product": "Python",
+    "version": null,
+    "question": "Is walk_up=True supported in PurePath.relative_to()?",
+    "expected_status": "clarify",
+    "expected_phrase": "no",
+    "follow_version": "3.11",
+    "expect_conflict": true
+  },
+  {
+    "id": "BL-26",
+    "category": "paraphrase_conflict",
+    "product": "NumPy",
+    "version": null,
+    "question": "Can I specify copy=False in numpy.asarray()?",
+    "expected_status": "clarify",
+    "expected_phrase": "yes",
+    "follow_version": "2.0",
+    "expect_conflict": true
+  },
+  {
+    "id": "BL-27",
+    "category": "paraphrase_conflict",
+    "product": "NumPy",
+    "version": null,
+    "question": "numpy.asarray 能不能传 device？",
+    "expected_status": "clarify",
+    "expected_phrase": "不支持",
+    "follow_version": "1.26",
+    "expect_conflict": true
+  },
+  {
+    "id": "BL-28",
+    "category": "paraphrase_conflict",
+    "product": "Python",
+    "version": null,
+    "question": "Should I expect distutils to still be included in Python?",
+    "expected_status": "clarify",
+    "expected_phrase": "removed",
+    "follow_version": "3.12",
+    "expect_conflict": true
+  },
+  {
+    "id": "BL-29",
+    "category": "paraphrase_conflict",
+    "product": "Python",
+    "version": null,
+    "question": "Is the standard library cgi module still maintained?",
+    "expected_status": "clarify",
+    "expected_phrase": "no longer",
+    "follow_version": "3.13",
+    "expect_conflict": true
+  },
+  {
+    "id": "BL-30",
+    "category": "paraphrase_conflict",
+    "product": "Python",
+    "version": null,
+    "question": "Can I pass entrypoint to sqlite3.Connection.load_extension()?",
+    "expected_status": "clarify",
+    "expected_phrase": "yes",
+    "follow_version": "3.12",
+    "expect_conflict": true
+  },
+  {
+    "id": "BL-31",
+    "category": "factual_diverse",
+    "product": "Python",
+    "version": "3.12",
+    "question": "How long does sqlite3 wait by default before raising an OperationalError on a locked database?",
+    "expected_status": "answered",
+    "expected_phrase": "five seconds",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-32",
+    "category": "factual_diverse",
+    "product": "Python",
+    "version": "3.11",
+    "question": "How many SQL statements does sqlite3 cache internally by default?",
+    "expected_status": "answered",
+    "expected_phrase": "128",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-33",
+    "category": "factual_diverse",
+    "product": "Django",
+    "version": "5.0",
+    "question": "By default, how many seconds does a Django session cookie last (SESSION_COOKIE_AGE)?",
+    "expected_status": "answered",
+    "expected_phrase": "1209600",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-34",
+    "category": "factual_diverse",
+    "product": "Django",
+    "version": "4.2",
+    "question": "What is the default maximum request body size in bytes for DATA_UPLOAD_MAX_MEMORY_SIZE?",
+    "expected_status": "answered",
+    "expected_phrase": "2621440",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-35",
+    "category": "factual_diverse",
+    "product": "Django",
+    "version": "5.1",
+    "question": "Is Django DEBUG enabled or False by default?",
+    "expected_status": "answered",
+    "expected_phrase": "false",
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-36",
+    "category": "unanswerable_blind",
+    "product": "Python",
+    "version": "3.12",
+    "question": "How do I enable Raft consensus replication inside Python sqlite3?",
+    "expected_status": "insufficient",
+    "expected_phrase": null,
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-37",
+    "category": "unanswerable_blind",
+    "product": "Django",
+    "version": "5.0",
+    "question": "What is the default WEBSOCKET_QUIC_HANDSHAKE_TIMEOUT in Django settings?",
+    "expected_status": "insufficient",
+    "expected_phrase": null,
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-38",
+    "category": "unanswerable_blind",
+    "product": "NumPy",
+    "version": "2.0",
+    "question": "How does numpy.neural_attention_softmax quantize FP4 weights?",
+    "expected_status": "insufficient",
+    "expected_phrase": null,
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-39",
+    "category": "unanswerable_blind",
+    "product": "Python",
+    "version": "3.13",
+    "question": "What is the top speed of a Tokaido Shinkansen train?",
+    "expected_status": "insufficient",
+    "expected_phrase": null,
+    "expect_conflict": false
+  },
+  {
+    "id": "BL-40",
+    "category": "unanswerable_blind",
+    "product": "Django",
+    "version": "4.2",
+    "question": "How do I configure Istio mTLS sidecar injection?",
+    "expected_status": "insufficient",
+    "expected_phrase": null,
+    "expect_conflict": false
+  }
+]

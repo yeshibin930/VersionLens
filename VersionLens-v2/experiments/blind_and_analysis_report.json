@@ -1,0 +1,381 @@
+{
+  "blind_40": {
+    "summary": {
+      "correct": 36,
+      "total": 40,
+      "accuracy": 0.9,
+      "conflict_tp_fp_fn": [
+        9,
+        0,
+        1
+      ],
+      "conflict_precision": 1.0,
+      "conflict_recall": 0.9,
+      "conflict_f1": 0.9474,
+      "over_clarification": [
+        0,
+        0
+      ],
+      "citation_grounded": [
+        34,
+        34
+      ],
+      "mean_ms": 92.47,
+      "by_category": {
+        "paraphrase_param_en": {
+          "correct": 9,
+          "total": 10,
+          "accuracy": 0.9
+        },
+        "paraphrase_param_zh": {
+          "correct": 6,
+          "total": 6,
+          "accuracy": 1.0
+        },
+        "paraphrase_param_trap": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "paraphrase_conflict": {
+          "correct": 9,
+          "total": 10,
+          "accuracy": 0.9
+        },
+        "factual_diverse": {
+          "correct": 3,
+          "total": 5,
+          "accuracy": 0.6
+        },
+        "unanswerable_blind": {
+          "correct": 5,
+          "total": 5,
+          "accuracy": 1.0
+        }
+      },
+      "by_product": {
+        "Python": {
+          "correct": 24,
+          "total": 27,
+          "accuracy": 0.8889
+        },
+        "NumPy": {
+          "correct": 8,
+          "total": 8,
+          "accuracy": 1.0
+        },
+        "Django": {
+          "correct": 4,
+          "total": 5,
+          "accuracy": 0.8
+        }
+      }
+    },
+    "failures": [
+      {
+        "id": "BL-14",
+        "category": "paraphrase_param_en",
+        "product": "Python",
+        "ok": false,
+        "grounded": true,
+        "version_clean": true,
+        "predicted_conflict": false,
+        "expected_conflict": false,
+        "over_clarified": false,
+        "status_turn1": "answered",
+        "status_final": "answered",
+        "mode": "extractive",
+        "ms": 14.49
+      },
+      {
+        "id": "BL-29",
+        "category": "paraphrase_conflict",
+        "product": "Python",
+        "ok": false,
+        "grounded": true,
+        "version_clean": true,
+        "predicted_conflict": false,
+        "expected_conflict": true,
+        "over_clarified": false,
+        "status_turn1": "answered",
+        "status_final": "answered",
+        "mode": "extractive",
+        "ms": 71.4
+      },
+      {
+        "id": "BL-31",
+        "category": "factual_diverse",
+        "product": "Python",
+        "ok": false,
+        "grounded": true,
+        "version_clean": true,
+        "predicted_conflict": false,
+        "expected_conflict": false,
+        "over_clarified": false,
+        "status_turn1": "insufficient",
+        "status_final": "insufficient",
+        "mode": "extractive",
+        "ms": 7.02
+      },
+      {
+        "id": "BL-35",
+        "category": "factual_diverse",
+        "product": "Django",
+        "ok": false,
+        "grounded": true,
+        "version_clean": true,
+        "predicted_conflict": false,
+        "expected_conflict": false,
+        "over_clarified": false,
+        "status_turn1": "answered",
+        "status_final": "answered",
+        "mode": "extractive",
+        "ms": 173.75
+      }
+    ]
+  },
+  "bm25_vs_hybrid_diff": {
+    "hybrid_wins": [
+      {
+        "id": "VL-002",
+        "category": "version_scoped_fact",
+        "product": "Python",
+        "question": "What is the default sqlite3 timeout?"
+      },
+      {
+        "id": "VL-036",
+        "category": "version_scoped_fact",
+        "product": "Python",
+        "question": "Is datetime.utcnow deprecated?"
+      },
+      {
+        "id": "VL-037",
+        "category": "version_scoped_fact",
+        "product": "Python",
+        "question": "Is datetime.utcnow deprecated?"
+      },
+      {
+        "id": "VL-144",
+        "category": "conflict_support_status",
+        "product": "Python",
+        "question": "Does the standard library still support distutils?"
+      },
+      {
+        "id": "VL-179",
+        "category": "unanswerable_hard_and_ood",
+        "product": "Python",
+        "question": "What is asyncio.hyperthread_affinity default?"
+      }
+    ],
+    "bm25_wins": []
+  },
+  "apples_to_apples_offline_vs_local_qwen": {
+    "summary": {
+      "sample_size": 15,
+      "offline_correct": 14,
+      "offline_accuracy": 0.9333,
+      "offline_mean_ms": 21.1,
+      "local_qwen_correct": 9,
+      "local_qwen_accuracy": 0.6,
+      "local_qwen_fallbacks": 0,
+      "local_qwen_mean_ms": 2848.7
+    },
+    "rows": [
+      {
+        "id": "BL-01",
+        "product": "Python",
+        "version": "3.11",
+        "question": "Can I pass autocommit=True to sqlite3.connect()?",
+        "expected": "no",
+        "offline_ok": true,
+        "offline_ms": 23.48,
+        "llm_ok": false,
+        "llm_mode": "model",
+        "llm_ms": 3071.57,
+        "llm_answer": "Yes, you can pass autocommit=True to sqlite3.connect()."
+      },
+      {
+        "id": "BL-02",
+        "product": "Python",
+        "version": "3.12",
+        "question": "Is passing autocommit=False allowed when calling sqlite3.connect()?",
+        "expected": "yes",
+        "offline_ok": true,
+        "offline_ms": 28.36,
+        "llm_ok": false,
+        "llm_mode": "model",
+        "llm_ms": 3249.34,
+        "llm_answer": "No, passing autocommit=False is not allowed when calling sqlite3.connect()."
+      },
+      {
+        "id": "BL-03",
+        "product": "Python",
+        "version": "3.11",
+        "question": "sqlite3.connect 能传 autocommit 吗？",
+        "expected": "不支持",
+        "offline_ok": true,
+        "offline_ms": 22.96,
+        "llm_ok": true,
+        "llm_mode": "model",
+        "llm_ms": 3057.44,
+        "llm_answer": "No, sqlite3.connect不能传autocommit"
+      },
+      {
+        "id": "BL-04",
+        "product": "Python",
+        "version": "3.12",
+        "question": "调用 sqlite3.connect 时可以传 autocommit=True 吗？",
+        "expected": "支持",
+        "offline_ok": true,
+        "offline_ms": 23.63,
+        "llm_ok": true,
+        "llm_mode": "model",
+        "llm_ms": 3167.13,
+        "llm_answer": "Yes, autocommit=True can be passed to sqlite3.connect."
+      },
+      {
+        "id": "BL-05",
+        "product": "Python",
+        "version": "3.11",
+        "question": "Path.glob 支不支持 case_sensitive？",
+        "expected": "不支持",
+        "offline_ok": true,
+        "offline_ms": 25.14,
+        "llm_ok": true,
+        "llm_mode": "model",
+        "llm_ms": 2504.85,
+        "llm_answer": "No"
+      },
+      {
+        "id": "BL-06",
+        "product": "Python",
+        "version": "3.12",
+        "question": "Path.glob 可以传 case_sensitive=False 吗？",
+        "expected": "支持",
+        "offline_ok": true,
+        "offline_ms": 23.51,
+        "llm_ok": false,
+        "llm_mode": "model",
+        "llm_ms": 2763.07,
+        "llm_answer": "No, it cannot."
+      },
+      {
+        "id": "BL-07",
+        "product": "Python",
+        "version": "3.12",
+        "question": "Is eager_start valid in asyncio.Task()?",
+        "expected": "yes",
+        "offline_ok": true,
+        "offline_ms": 20.18,
+        "llm_ok": true,
+        "llm_mode": "model",
+        "llm_ms": 2808.42,
+        "llm_answer": "Yes, eager_start is valid in asyncio.Task()"
+      },
+      {
+        "id": "BL-08",
+        "product": "Python",
+        "version": "3.11",
+        "question": "Can I use eager_start=True with asyncio.Task()?",
+        "expected": "no",
+        "offline_ok": true,
+        "offline_ms": 18.57,
+        "llm_ok": false,
+        "llm_mode": "model",
+        "llm_ms": 2804.79,
+        "llm_answer": "Yes, you can use eager_start=True with asyncio.Task()"
+      },
+      {
+        "id": "BL-09",
+        "product": "NumPy",
+        "version": "1.26",
+        "question": "Can I pass copy=False to numpy.asarray()?",
+        "expected": "no",
+        "offline_ok": true,
+        "offline_ms": 14.84,
+        "llm_ok": false,
+        "llm_mode": "model",
+        "llm_ms": 2840.12,
+        "llm_answer": "Yes, you can pass copy=False to numpy.asarray()."
+      },
+      {
+        "id": "BL-10",
+        "product": "NumPy",
+        "version": "2.0",
+        "question": "Does numpy.asarray allow specifying device='cpu'?",
+        "expected": "yes",
+        "offline_ok": true,
+        "offline_ms": 15.25,
+        "llm_ok": true,
+        "llm_mode": "model",
+        "llm_ms": 2729.13,
+        "llm_answer": "Yes"
+      },
+      {
+        "id": "BL-11",
+        "product": "NumPy",
+        "version": "2.0",
+        "question": "numpy.asarray 能传 copy 吗？",
+        "expected": "支持",
+        "offline_ok": true,
+        "offline_ms": 22.82,
+        "llm_ok": true,
+        "llm_mode": "model",
+        "llm_ms": 2688.31,
+        "llm_answer": "Yes, copy is not passed."
+      },
+      {
+        "id": "BL-12",
+        "product": "NumPy",
+        "version": "1.26",
+        "question": "numpy.asarray 支不支持 device？",
+        "expected": "不支持",
+        "offline_ok": true,
+        "offline_ms": 16.04,
+        "llm_ok": true,
+        "llm_mode": "model",
+        "llm_ms": 2470.34,
+        "llm_answer": "No"
+      },
+      {
+        "id": "BL-13",
+        "product": "Python",
+        "version": "3.13",
+        "question": "Can I supply newline='\\n' to Path.read_text()?",
+        "expected": "yes",
+        "offline_ok": true,
+        "offline_ms": 21.06,
+        "llm_ok": true,
+        "llm_mode": "model",
+        "llm_ms": 2887.59,
+        "llm_answer": "Yes, you can supply newline='\\n' to Path.read_text()"
+      },
+      {
+        "id": "BL-14",
+        "product": "Python",
+        "version": "3.12",
+        "question": "Is newline accepted by Path.read_text()?",
+        "expected": "no",
+        "offline_ok": false,
+        "offline_ms": 16.84,
+        "llm_ok": false,
+        "llm_mode": "model",
+        "llm_ms": 2778.59,
+        "llm_answer": "Yes"
+      },
+      {
+        "id": "BL-15",
+        "product": "Python",
+        "version": "3.13",
+        "question": "Can I pass filter to sqlite3.Connection.iterdump()?",
+        "expected": "yes",
+        "offline_ok": true,
+        "offline_ms": 23.87,
+        "llm_ok": true,
+        "llm_mode": "model",
+        "llm_ms": 2909.74,
+        "llm_answer": "Yes, you can pass a filter to sqlite3.Connection.iterdump()."
+      }
+    ]
+  }
+}

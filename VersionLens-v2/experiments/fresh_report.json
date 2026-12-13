@@ -1,0 +1,962 @@
+{
+  "model": "extractive",
+  "calls": 0,
+  "cost": 0,
+  "top_k": 6,
+  "sha256": {
+    "experiments\\fresh.json": "23a8ed8aa9214cf6e11665c85ac5938d640d7e2d99dc14be45450e13c3435dbe",
+    "data\\source_manifest.json": "eea9cf63cfef661957572866980a30ecdbf5bf92924e93fad05c4188b1bcaf8e",
+    "backend\\core\\answer.py": "2e836b7ff6898c8ad858cafb12d49c3fdc81435fdd6bbcf70a5020ddf291eb31",
+    "backend\\core\\config.py": "254ed4f1aec4811e4d1ac40e14c81b0b1abaccc4f41b14252cb210a6033e5a23",
+    "backend\\core\\db.py": "326a12e2e51fcc5d4c78e3719b5f82694555be897e0f790cbf99892bb64f4756",
+    "backend\\core\\facts.py": "06ebcee5179bddc69d1a24e455ab78ed41ac3f57970d15e4bc7b6e9b0a818cbf",
+    "backend\\core\\ingest.py": "919a19c559dbf4b3c62c4a2d4ac6108e2300f4698939598bbad11c194c55e599",
+    "backend\\core\\local_model.py": "e8ccad3da21d281388721ea782c188d13e0bf24681866950c94fb9aca46952df",
+    "backend\\core\\model.py": "332a6c62de2bb0fd0b4304a44609bd113fe4afe2ae0f440a4f798221001d46b2",
+    "backend\\core\\retrieval.py": "c7014174d6ad6c6059bfeb75ba81f054de9d62ce7396dd3fcf67a9565264bbf5",
+    "backend\\core\\textutil.py": "d344fd969f5db247989cbbed3d5b366ec85a1f21c9b949fd2f730b4a170780b6"
+  },
+  "results": {
+    "A": {
+      "summary": {
+        "correct": 2,
+        "total": 7,
+        "version": [
+          0,
+          4
+        ],
+        "conflict_tp_fp_fn": [
+          0,
+          0,
+          1
+        ],
+        "precision": null,
+        "recall": 0.0,
+        "quoted": [
+          5,
+          5
+        ],
+        "refused": 2,
+        "follow": 0,
+        "mean_task_ms": 2734.43
+      },
+      "rows": [
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_2dcf26d653564d6b",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\nIf fewer than size rows are available, as many rows as are available are returned.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_a5842eed018c4eeb",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "If fewer than size rows are available, as many rows as are available are returned.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_d715163a55524ba2",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return an empty list if no rows are available.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_92e2cdeff8f64a87",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return an empty list if no more rows are available.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_6d64330921ab437a",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return an empty list if no rows are available.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 2934.04
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_5278fb4d85e248e1",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\nIf fewer than size rows are available, as many rows as are available are returned.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_2c334dcce8664649",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "If fewer than size rows are available, as many rows as are available are returned.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_00d8765565164503",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return an empty list if no rows are available.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_f9ab1fdd501042ec",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return an empty list if no more rows are available.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_f7bfb49eda1d4c7c",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return an empty list if no rows are available.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 2990.12
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_3a03a1aff2594aab",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\nrowcount Read-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_24ceb83fa4a842ef",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "rowcount Read-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_279dc950683443dc",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "rowcount Read-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_906f102d8a9c4a9c",
+                  "document_id": "doc_41862ce089b64bc2",
+                  "product": "Python",
+                  "version": "3.13",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "other statements, including CTE queries.",
+                  "source_url": "https://docs.python.org/3.13/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_debacd2794c548ba",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Aborted queries will raise an OperationalError .",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 3186.18
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_4a71d4c47d7c4acf",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\nrowcount Read-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_247265b5700047e9",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "rowcount Read-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_15578b43362e47c8",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "rowcount Read-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_d8255646bf11444e",
+                  "document_id": "doc_41862ce089b64bc2",
+                  "product": "Python",
+                  "version": "3.13",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "other statements, including CTE queries.",
+                  "source_url": "https://docs.python.org/3.13/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_787812a6eb644826",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Aborted queries will raise an OperationalError .",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 3117.03
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_15a4b40a93d64eed",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.12):\n\ndistutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_e0e09dcfb690435e",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_f31a90d636be43a8",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "The distutils package provides support for building and installing additional modules into a Python installation.",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_53037d921a0a4932",
+                  "document_id": "doc_0dd704fd35e44d92",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "cgi — Common Gateway Interface support",
+                  "text": "Since it may consume standard input, it should be instantiated only once.",
+                  "source_url": "https://docs.python.org/3.11/library/cgi.html"
+                },
+                {
+                  "id": "ev_94a9602873114733",
+                  "document_id": "doc_33b733eab7494237",
+                  "product": "Python",
+                  "version": "3.13",
+                  "title": "cgi — Common Gateway Interface support",
+                  "text": "This module is no longer part of the Python standard library.",
+                  "source_url": "https://docs.python.org/3.13/library/cgi.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 3322.2
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_ae709f10f78c4376",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.11 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 1870.68
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_ecd6f7aa9d864073",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.12 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 1720.75
+            }
+          ]
+        }
+      ]
+    },
+    "B": {
+      "summary": {
+        "correct": 6,
+        "total": 7,
+        "version": [
+          4,
+          4
+        ],
+        "conflict_tp_fp_fn": [
+          0,
+          0,
+          1
+        ],
+        "precision": null,
+        "recall": 0.0,
+        "quoted": [
+          5,
+          5
+        ],
+        "refused": 2,
+        "follow": 0,
+        "mean_task_ms": 20.44
+      },
+      "rows": [
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_8f1f336d55d84ea7",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\nReturn all (remaining) rows of a query result as a list . Return an empty list if no rows are available. Note that the arraysize attribute can affect the performance of this operation.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_c844d04757e84e97",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return all (remaining) rows of a query result as a list . Return an empty list if no rows are available. Note that the arraysize attribute can affect the performance of this operation.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 13.86
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_dec6dfe0814f465d",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\nReturn all (remaining) rows of a query result as a list . Return an empty list if no rows are available. Note that the arraysize attribute can affect the performance of this operation.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_1cafe36cb4454aa0",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return all (remaining) rows of a query result as a list . Return an empty list if no rows are available. Note that the arraysize attribute can affect the performance of this operation.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 15.15
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_7ef2520f892b4da8",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\nRead-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries. It is only updated by the execute() and executemany() methods, after the statement has run to completion. This means that any resulting rows must be fetched in order for rowcount to be updated.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_e0d0aea014a947ed",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Read-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries. It is only updated by the execute() and executemany() methods, after the statement has run to completion. This means that any resulting rows must be fetched in order for rowcount to be updated.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 21.65
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_e481d8729c18435e",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\nRead-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries. It is only updated by the execute() and executemany() methods, after the statement has run to completion. This means that any resulting rows must be fetched in order for rowcount to be updated.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_26292da68d6948b3",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Read-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries. It is only updated by the execute() and executemany() methods, after the statement has run to completion. This means that any resulting rows must be fetched in order for rowcount to be updated.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 15.57
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_c9faa294ffa4411c",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.12):\n\ndistutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_49b1814c0c514512",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_f20650523bb34a97",
+                  "document_id": "doc_b609cfdc4f61496a",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "cgi — Common Gateway Interface support",
+                  "text": "Since it may consume standard input, it should be instantiated only once.",
+                  "source_url": "https://docs.python.org/3.12/library/cgi.html"
+                },
+                {
+                  "id": "ev_623bc66011a548e2",
+                  "document_id": "doc_1be34e4e50ed4c8e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "Coroutines and Tasks",
+                  "text": "While terminating a task group is not natively supported by the standard library, termination can be achieved by adding an exception-raising task to the task group and ignoring the raised exception:",
+                  "source_url": "https://docs.python.org/3.12/library/asyncio-task.html"
+                },
+                {
+                  "id": "ev_7f5b0126746e4a78",
+                  "document_id": "doc_b609cfdc4f61496a",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "cgi — Common Gateway Interface support",
+                  "text": "There’s one reason why you should still test your script from the command line: if it contains a syntax error, the Python interpreter won’t execute it at all, and the HTTP server will most likely send a cryptic error to the client.",
+                  "source_url": "https://docs.python.org/3.12/library/cgi.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 36.83
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_776a655891e043ba",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.11 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 13.68
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_25b69735369f4429",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.12 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 26.37
+            }
+          ]
+        }
+      ]
+    },
+    "C": {
+      "summary": {
+        "correct": 7,
+        "total": 7,
+        "version": [
+          4,
+          4
+        ],
+        "conflict_tp_fp_fn": [
+          1,
+          0,
+          0
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "quoted": [
+          5,
+          5
+        ],
+        "refused": 2,
+        "follow": 1,
+        "mean_task_ms": 31.44
+      },
+      "rows": [
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_6c1699a868f84851",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\nReturn all (remaining) rows of a query result as a list . Return an empty list if no rows are available. Note that the arraysize attribute can affect the performance of this operation.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_ce482a98bd474364",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return all (remaining) rows of a query result as a list . Return an empty list if no rows are available. Note that the arraysize attribute can affect the performance of this operation.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 19.84
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_fcc9294f0a0a4c10",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\nReturn all (remaining) rows of a query result as a list . Return an empty list if no rows are available. Note that the arraysize attribute can affect the performance of this operation.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_e57f6c071881475b",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return all (remaining) rows of a query result as a list . Return an empty list if no rows are available. Note that the arraysize attribute can affect the performance of this operation.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 18.22
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_5baee5ceb27a459f",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\nRead-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries. It is only updated by the execute() and executemany() methods, after the statement has run to completion. This means that any resulting rows must be fetched in order for rowcount to be updated.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_5f7be3950c1c4461",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Read-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries. It is only updated by the execute() and executemany() methods, after the statement has run to completion. This means that any resulting rows must be fetched in order for rowcount to be updated.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 30.59
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_e56e3d34141549d0",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\nRead-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries. It is only updated by the execute() and executemany() methods, after the statement has run to completion. This means that any resulting rows must be fetched in order for rowcount to be updated.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_139ffd2632824c96",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Read-only attribute that provides the number of modified rows for INSERT , UPDATE , DELETE , and REPLACE statements; is -1 for other statements, including CTE queries. It is only updated by the execute() and executemany() methods, after the statement has run to completion. This means that any resulting rows must be fetched in order for rowcount to be updated.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 13.32
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_099bd636f3e34c63",
+              "status": "clarify",
+              "answer": "The answer differs between versions (Python: 3.11, 3.12, 3.13). Pick the version you mean and I will answer strictly from that version's evidence.",
+              "product": "Python",
+              "version": null,
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_186bcc8804c84368",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "The distutils package provides support for building and installing additional modules into a Python installation.",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_c8d09329ae154c62",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "This module is no longer part of the Python standard library.",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_9c8b376087184272",
+                  "document_id": "doc_b609cfdc4f61496a",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "cgi — Common Gateway Interface support",
+                  "text": "Since it may consume standard input, it should be instantiated only once.",
+                  "source_url": "https://docs.python.org/3.12/library/cgi.html"
+                },
+                {
+                  "id": "ev_fe256bbd32dc4216",
+                  "document_id": "doc_62078bad1ff442a0",
+                  "product": "Python",
+                  "version": "3.13",
+                  "title": "Coroutines and tasks",
+                  "text": "While terminating a task group is not natively supported by the standard library, termination can be achieved by adding an exception-raising task to the task group and ignoring the raised exception:",
+                  "source_url": "https://docs.python.org/3.13/library/asyncio-task.html"
+                }
+              ],
+              "conflicts": [
+                {
+                  "type": "support",
+                  "description": "support fact 'distutils' has different values: deprecated (3.11, distutils — Building and installing Python modules); removed (3.12, distutils — Building and installing Python modules); unsupported (3.12, distutils — Building and installing Python modules)",
+                  "evidence_ids": [
+                    "ev_186bcc8804c84368",
+                    "ev_c8d09329ae154c62"
+                  ]
+                }
+              ],
+              "mode": "extractive",
+              "ms": 69.76
+            },
+            {
+              "request_id": "req_2693dd4055574112",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.12):\n\ndistutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_562115ff90de4831",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_82b7f53c217341f7",
+                  "document_id": "doc_b609cfdc4f61496a",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "cgi — Common Gateway Interface support",
+                  "text": "Since it may consume standard input, it should be instantiated only once.",
+                  "source_url": "https://docs.python.org/3.12/library/cgi.html"
+                },
+                {
+                  "id": "ev_34a6a53479944ad3",
+                  "document_id": "doc_1be34e4e50ed4c8e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "Coroutines and Tasks",
+                  "text": "While terminating a task group is not natively supported by the standard library, termination can be achieved by adding an exception-raising task to the task group and ignoring the raised exception:",
+                  "source_url": "https://docs.python.org/3.12/library/asyncio-task.html"
+                },
+                {
+                  "id": "ev_9acf492382524f77",
+                  "document_id": "doc_b609cfdc4f61496a",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "cgi — Common Gateway Interface support",
+                  "text": "There’s one reason why you should still test your script from the command line: if it contains a syntax error, the Python interpreter won’t execute it at all, and the HTTP server will most likely send a cryptic error to the client.",
+                  "source_url": "https://docs.python.org/3.12/library/cgi.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 40.63
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_25ff67bb4b3445ca",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.11 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 14.64
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_9bc19627779644e8",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.12 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 13.07
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

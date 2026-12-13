@@ -1,0 +1,290 @@
+[
+  {
+    "path": "gpt-integration\\upstream\\lightrag-readme-v1.5.8.md",
+    "source_url": "https://raw.githubusercontent.com/HKUDS/LightRAG/v1.5.8/README.md",
+    "sha256": "3aef2bb31f97fe81035f4815543a83561bdef0bfd3c409c3822beacb4dcc6c8a",
+    "bytes": 60364
+  },
+  {
+    "path": "gpt-integration\\upstream\\lightrag-pyproject-v1.5.8.toml",
+    "source_url": "https://raw.githubusercontent.com/HKUDS/LightRAG/v1.5.8/pyproject.toml",
+    "sha256": "dfaf088d1c1e7da5164977bdc334bf9ecd26522bfd34d9dbe4bcf6e5d01148d0",
+    "bytes": 11478
+  },
+  {
+    "path": "gpt-integration\\upstream\\lightrag-LICENSE",
+    "source_url": "https://raw.githubusercontent.com/HKUDS/LightRAG/v1.5.8/LICENSE",
+    "sha256": "0c16924564059e493c86854574660a47ed1dcc2a476ba7b5f949d3f2f73a1984",
+    "bytes": 1070
+  },
+  {
+    "path": "data\\sources\\python-3.11-sqlite3.html",
+    "source_url": "https://docs.python.org/3.11/library/sqlite3.html",
+    "sha256": "d85840c64dce31026a463e64234e4d395bfaa71fadc3475a9d3eec50f9fba61a",
+    "bytes": 271807,
+    "product": "Python",
+    "version": "3.11"
+  },
+  {
+    "path": "data\\sources\\python-3.12-sqlite3.html",
+    "source_url": "https://docs.python.org/3.12/library/sqlite3.html",
+    "sha256": "8e3ed97947283c080f0d25adc18b9c17d781b234d3a514883256536aaeb6c685",
+    "bytes": 310373,
+    "product": "Python",
+    "version": "3.12"
+  },
+  {
+    "path": "data\\sources\\python-3.11-distutils.html",
+    "source_url": "https://docs.python.org/3.11/library/distutils.html",
+    "sha256": "175d5bc6d4744f6c29e9f1cff28ea459182b96d848aa2488b0d01bd39b6aca2e",
+    "bytes": 17725,
+    "product": "Python",
+    "version": "3.11"
+  },
+  {
+    "path": "data\\sources\\python-3.12-distutils.html",
+    "source_url": "https://docs.python.org/3.12/library/distutils.html",
+    "sha256": "1e6474f74d6a100d9170453503bc3c972cb414d3d32e55ea7f3be15c1848215e",
+    "bytes": 15329,
+    "product": "Python",
+    "version": "3.12"
+  },
+  {
+    "path": "data\\sources\\python-license.html",
+    "source_url": "https://docs.python.org/3.12/license.html",
+    "sha256": "59a844677762920953eb93ad8eaf34df1c6fb2fad91a45740db851f68b4f2914",
+    "bytes": 81999
+  },
+  {
+    "path": "data\\sources\\python-3.13-sqlite3.html",
+    "source_url": "https://docs.python.org/3.13/library/sqlite3.html",
+    "product": "Python",
+    "version": "3.13",
+    "sha256": "894e1d9708f97749dd26cdf1b1dc99282968bc5148280231b0c140d6fab14bf7",
+    "bytes": 314907
+  },
+  {
+    "path": "data\\sources\\python-3.11-pathlib.html",
+    "source_url": "https://docs.python.org/3.11/library/pathlib.html",
+    "product": "Python",
+    "version": "3.11",
+    "sha256": "fa93bee9a3f3ad613e01decbb31e35ad0f0903978dacdfbdd9996fe16bd82fe1",
+    "bytes": 178156
+  },
+  {
+    "path": "data\\sources\\python-3.12-pathlib.html",
+    "source_url": "https://docs.python.org/3.12/library/pathlib.html",
+    "product": "Python",
+    "version": "3.12",
+    "sha256": "8c1c309209d24ab60ab1315e77be43af496220480891dd12bdaac7e364da0faa",
+    "bytes": 210454
+  },
+  {
+    "path": "data\\sources\\python-3.13-pathlib.html",
+    "source_url": "https://docs.python.org/3.13/library/pathlib.html",
+    "product": "Python",
+    "version": "3.13",
+    "sha256": "2139895b47443d99a348250bce4ee55d333e03a6fc1cc85dde362ffc81c39a30",
+    "bytes": 244770
+  },
+  {
+    "path": "data\\sources\\python-3.11-datetime.html",
+    "source_url": "https://docs.python.org/3.11/library/datetime.html",
+    "product": "Python",
+    "version": "3.11",
+    "sha256": "9bba47a70b26fff1a2e6fe2e342296f62572991f296474cbc0925aa620102776",
+    "bytes": 392067
+  },
+  {
+    "path": "data\\sources\\python-3.12-datetime.html",
+    "source_url": "https://docs.python.org/3.12/library/datetime.html",
+    "product": "Python",
+    "version": "3.12",
+    "sha256": "c945c77a66f1a95242e3b16e14161e726a7bb6ef0f2b7eb54f55ce5c119cfe9e",
+    "bytes": 404437
+  },
+  {
+    "path": "data\\sources\\python-3.13-datetime.html",
+    "source_url": "https://docs.python.org/3.13/library/datetime.html",
+    "product": "Python",
+    "version": "3.13",
+    "sha256": "543314298108e758cf45525e8c9ebd666c95b634ff84c254ea044040fce7ecc9",
+    "bytes": 416073
+  },
+  {
+    "path": "data\\sources\\python-3.11-cgi.html",
+    "source_url": "https://docs.python.org/3.11/library/cgi.html",
+    "product": "Python",
+    "version": "3.11",
+    "sha256": "d96c19dad0953e4d9c9b0106c02400df965391abb3560411780fd872a3ccb2e6",
+    "bytes": 70966
+  },
+  {
+    "path": "data\\sources\\python-3.12-cgi.html",
+    "source_url": "https://docs.python.org/3.12/library/cgi.html",
+    "product": "Python",
+    "version": "3.12",
+    "sha256": "5a6d25c925e5f6586079199f1a7fb095e69d927e1f7ce22f87a98854fbd9976e",
+    "bytes": 71636
+  },
+  {
+    "path": "data\\sources\\python-3.13-cgi.html",
+    "source_url": "https://docs.python.org/3.13/library/cgi.html",
+    "product": "Python",
+    "version": "3.13",
+    "sha256": "9aa3697e897a021a3d9772b8dd3db098162e3f0951f4558fc550cb45895b952e",
+    "bytes": 15426
+  },
+  {
+    "path": "data\\sources\\python-3.11-asyncio-task.html",
+    "source_url": "https://docs.python.org/3.11/library/asyncio-task.html",
+    "product": "Python",
+    "version": "3.11",
+    "sha256": "4fdb2bb3b67c235de14eedc8e6552ffae6ca93517d5f42824829d5999a62f84b",
+    "bytes": 141542
+  },
+  {
+    "path": "data\\sources\\python-3.12-asyncio-task.html",
+    "source_url": "https://docs.python.org/3.12/library/asyncio-task.html",
+    "product": "Python",
+    "version": "3.12",
+    "sha256": "5a2fe860f76c5a60fe673b06d4d7b101c8b1bfea2dd6f48bd99090ada0475943",
+    "bytes": 156345
+  },
+  {
+    "path": "data\\sources\\python-3.13-asyncio-task.html",
+    "source_url": "https://docs.python.org/3.13/library/asyncio-task.html",
+    "product": "Python",
+    "version": "3.13",
+    "sha256": "9e47c8a06ab46b077c38da4f3b409115f1c5c9eabd0be5e14124632cb984497b",
+    "bytes": 167705
+  },
+  {
+    "path": "data\\sources\\django-4.2-settings.html",
+    "source_url": "https://docs.djangoproject.com/en/4.2/ref/settings/",
+    "product": "Django",
+    "version": "4.2",
+    "sha256": "927984943a6490f385e597ba9fb94a8003e47b02de380711ab785b0661c57da3",
+    "bytes": 404924
+  },
+  {
+    "path": "data\\sources\\django-5.0-settings.html",
+    "source_url": "https://docs.djangoproject.com/en/5.0/ref/settings/",
+    "product": "Django",
+    "version": "5.0",
+    "sha256": "ccd3f7d6eb18071502aad95f4d438cfea8981fc9e8b1b209700ad333d1754930",
+    "bytes": 397081
+  },
+  {
+    "path": "data\\sources\\django-5.1-settings.html",
+    "source_url": "https://docs.djangoproject.com/en/5.1/ref/settings/",
+    "product": "Django",
+    "version": "5.1",
+    "sha256": "cdbc53fe844168ea8f45b74eaeed546b73d8c5c7798bb0b04b5089df5ad82094",
+    "bytes": 396939
+  },
+  {
+    "path": "data\\sources\\numpy-1.26-array.html",
+    "source_url": "https://numpy.org/doc/1.26/reference/generated/numpy.array.html",
+    "product": "NumPy",
+    "version": "1.26",
+    "sha256": "a78955445b6bee75f5e2ee516cae1cf47f53ee465c4b6a48845f68612004cecb",
+    "bytes": 40020
+  },
+  {
+    "path": "data\\sources\\numpy-2.0-array.html",
+    "source_url": "https://numpy.org/doc/2.0/reference/generated/numpy.array.html",
+    "product": "NumPy",
+    "version": "2.0",
+    "sha256": "e3d2eea7283d851e14cd9f89edbd5dfe5a1bbf225cdbfd8201f3b8db29f8d78d",
+    "bytes": 44050
+  },
+  {
+    "path": "data\\sources\\numpy-1.26-asarray.html",
+    "source_url": "https://numpy.org/doc/1.26/reference/generated/numpy.asarray.html",
+    "product": "NumPy",
+    "version": "1.26",
+    "sha256": "4fb91cefef83e80a866d0dfcfb578acd84c36f3f00292e332cdc0beade88686a",
+    "bytes": 36981
+  },
+  {
+    "path": "data\\sources\\numpy-2.0-asarray.html",
+    "source_url": "https://numpy.org/doc/2.0/reference/generated/numpy.asarray.html",
+    "product": "NumPy",
+    "version": "2.0",
+    "sha256": "eafdd22a2331ae806fe3778fa85a8b5b9d21459b01e79fd08886b1be32ae38ff",
+    "bytes": 43202
+  },
+  {
+    "path": "data\\sources\\numpy-1.26-unique.html",
+    "source_url": "https://numpy.org/doc/1.26/reference/generated/numpy.unique.html",
+    "product": "NumPy",
+    "version": "1.26",
+    "sha256": "811cada06ab6600d292b6ecfef416d3cfb2ec6404eb591441caa335c26202edb",
+    "bytes": 41613
+  },
+  {
+    "path": "data\\sources\\numpy-2.0-unique.html",
+    "source_url": "https://numpy.org/doc/2.0/reference/generated/numpy.unique.html",
+    "product": "NumPy",
+    "version": "2.0",
+    "sha256": "33117ed03b0ef9b0a710d744c78bd7bcf32715ca79047f7a63a5223824560d67",
+    "bytes": 39558
+  },
+  {
+    "path": "data\\sources\\numpy-1.26-mean.html",
+    "source_url": "https://numpy.org/doc/1.26/reference/generated/numpy.mean.html",
+    "product": "NumPy",
+    "version": "1.26",
+    "sha256": "150b4290a83930ffd231094808962669a00aa4ebd7fccd305fffbc8c4971199f",
+    "bytes": 36318
+  },
+  {
+    "path": "data\\sources\\numpy-2.0-mean.html",
+    "source_url": "https://numpy.org/doc/2.0/reference/generated/numpy.mean.html",
+    "product": "NumPy",
+    "version": "2.0",
+    "sha256": "5a9bd67d485af454b4587f23a7da9e27667b40f18664236caa5ac32873bb5566",
+    "bytes": 40246
+  },
+  {
+    "path": "data\\sources\\numpy-1.26-linalg-solve.html",
+    "source_url": "https://numpy.org/doc/1.26/reference/generated/numpy.linalg.solve.html",
+    "product": "NumPy",
+    "version": "1.26",
+    "sha256": "313f8390f1b556199f384230f9720fc94377ba156b412fb44b1c9e1485a7e58a",
+    "bytes": 31052
+  },
+  {
+    "path": "data\\sources\\numpy-2.0-linalg-solve.html",
+    "source_url": "https://numpy.org/doc/2.0/reference/generated/numpy.linalg.solve.html",
+    "product": "NumPy",
+    "version": "2.0",
+    "sha256": "7c75e5daa25c472bb31932539abcba4a04355fdfbb0d088619d7c1a6c5021d45",
+    "bytes": 36606
+  },
+  {
+    "path": "data\\sources\\numpy-1.26-row-stack.html",
+    "source_url": "https://numpy.org/doc/1.26/reference/generated/numpy.row_stack.html",
+    "product": "NumPy",
+    "version": "1.26",
+    "sha256": "df2a8a311921913fa2436e3448b1f154fa728a458735cd853640b3e89a766384",
+    "bytes": 36267
+  },
+  {
+    "path": "data\\sources\\numpy-1.26-copy.html",
+    "source_url": "https://numpy.org/doc/1.26/reference/generated/numpy.copy.html",
+    "product": "NumPy",
+    "version": "1.26",
+    "sha256": "a46ba4b83cc66df0e0fcb0b46c1de8672e73e739c502c13d69ebafbb0aa174a0",
+    "bytes": 37043
+  },
+  {
+    "path": "data\\sources\\numpy-2.0-copy.html",
+    "source_url": "https://numpy.org/doc/2.0/reference/generated/numpy.copy.html",
+    "product": "NumPy",
+    "version": "2.0",
+    "sha256": "ca1919bf38e9565c27f58a94e4abbe8b43ef1585151283191b3497837bc54b5f",
+    "bytes": 36769
+  }
+]

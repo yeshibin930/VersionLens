@@ -1,0 +1,10 @@
+﻿[
+ ["What does fetchall return if no rows are available?", "3.11", "empty list", null],
+ ["What does fetchall return if no rows are available?", "3.12", "empty list", null],
+ ["What is rowcount for CTE queries?", "3.11", "is -1 for other statements, including cte queries", null],
+ ["What is rowcount for CTE queries?", "3.12", "is -1 for other statements, including cte queries", null],
+ ["Does the standard library still support distutils?", null, "removed", "3.12"],
+ ["Which Terraform provider manages Azure?", "3.11", null, null],
+ ["How do I deploy a Redis cluster?", "3.12", null, null]
+]
+

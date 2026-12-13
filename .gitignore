@@ -1,0 +1,22 @@
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+VersionLens-v2/.tmp/
+VersionLens-v2/backend/runtime/
+
+# Bundled local runtime dependencies & model weights (>100MB GitHub limit)
+lib/
+local-ai/node_modules/
+*.gguf
+
+# Local SQLite databases (rebuilt automatically via ingest_sources.py / launch.py)
+*.db
+*.db-wal
+*.db-shm
+
+# Secrets & OS files
+.env
+vault.location
+.DS_Store
+Thumbs.db

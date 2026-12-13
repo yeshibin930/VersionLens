@@ -1,0 +1,10 @@
+﻿[
+ ["Is distutils supported?", "3.11", "deprecated", null],
+ ["Is distutils supported?", "3.12", "removed", null],
+ ["What is the default sqlite3 timeout?", "3.11", "five seconds", null],
+ ["What is the default sqlite3 timeout?", "3.12", "five seconds", null],
+ ["What is the default cached_statements value?", "3.12", "128", null],
+ ["Is distutils supported?", null, "removed", "3.12"],
+ ["What is the lunar oxygen quota?", "3.11", null, null],
+ ["How to configure kubernetes ingress?", "3.12", null, null]
+]

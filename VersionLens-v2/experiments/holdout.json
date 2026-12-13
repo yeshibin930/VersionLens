@@ -1,0 +1,10 @@
+﻿[
+ ["What does fetchone return when no more rows are available?", "3.11", "return none if no more data is available", null],
+ ["What does fetchone return when no more rows are available?", "3.12", "return none if no more data is available", null],
+ ["What is the default arraysize?", "3.11", "1", null],
+ ["What is the default arraysize?", "3.12", "1", null],
+ ["Does Python support the distutils module?", null, "removed", "3.12"],
+ ["How does nginx route traffic?", "3.12", null, null],
+ ["What is the boiling point of nitrogen?", "3.11", null, null]
+]
+

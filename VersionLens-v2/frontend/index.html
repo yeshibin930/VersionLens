@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VersionLens · 多版本技术文档可信问答</title>
+  <link rel="stylesheet" href="./styles.css?v=states3">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">VL</div>
+          <div>
+            <h1 class="brand-title">VersionLens</h1>
+            <p class="brand-subtitle">多版本技术文档可信问答系统</p>
+          </div>
+        </div>
+
+        <nav class="view-tabs" aria-label="主视图切换">
+          <button type="button" class="tab-btn is-active" id="tab-qa" data-view="qa" aria-pressed="true">
+            问答工作台
+          </button>
+          <button type="button" class="tab-btn" id="tab-docs" data-view="docs" aria-pressed="false">
+            文档管理
+            <span class="count-pill" id="docs-count-pill">0</span>
+          </button>
+        </nav>
+
+        <div class="health-bar" id="health-bar" aria-live="polite">
+          <span class="status-dot is-loading" id="health-dot" aria-hidden="true"></span>
+          <span class="health-text" id="health-status-text">正在检查服务状态...</span>
+          <span class="meta-chip" id="health-retrieval-chip" hidden></span>
+          <span class="meta-chip" id="health-model-chip" hidden></span>
+          <button type="button" class="btn-ghost btn-sm" id="btn-refresh-all" title="重新加载服务状态、目录与文档">
+            刷新
+          </button>
+        </div>
+      </div>
+
+      <div class="mode-banner" id="extractive-banner" role="status" hidden>
+        <div class="mode-banner-inner">
+          <strong class="mode-banner-tag">抽取式无模型模式</strong>
+          <span id="extractive-banner-text">
+            当前服务运行在无大模型抽取模式，回答直接基于版本隔离检索到的原文片段整理，不代表大语言模型生成效果。
+          </span>
+        </div>
+      </div>
+
+      <div class="error-banner" id="global-error-banner" role="alert" hidden>
+        <div class="error-banner-inner">
+          <span id="global-error-text"></span>
+          <button type="button" class="btn-ghost btn-sm" id="btn-retry-init">重试连接</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- 问答工作台 -->
+      <section id="view-qa" class="view-panel" aria-label="多版本问答工作台">
+        <div class="qa-layout">
+          <aside class="qa-sidebar">
+            <section class="card" aria-labelledby="scope-heading">
+              <div class="card-header">
+                <h2 id="scope-heading" class="card-title">版本检索范围</h2>
+                <span class="badge badge-neutral" id="scope-summary-badge">待加载</span>
+              </div>
+
+              <div class="field">
+                <label for="product-select">目标产品</label>
+                <span id="product-hint" class="hint">按产品隔离文档知识库</span>
+                <select id="product-select" name="product" aria-describedby="product-hint" disabled>
+                  <option value="">正在加载产品目录...</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="version-select">文档版本</label>
+                <span id="version-hint" class="hint">指定版本将严格隔离；不指定时若存在差异将追问</span>
+                <select id="version-select" name="version" aria-describedby="version-hint" disabled>
+                  <option value="">不指定版本（自动检测 / 差异时追问）</option>
+                </select>
+              </div>
+
+              <div class="quick-version-wrap" id="quick-version-wrap" hidden>
+                <div class="sub-label">快速切换版本</div>
+                <div class="chip-row" id="quick-version-chips"></div>
+              </div>
+
+              <div class="scope-note" id="scope-note">
+                正在读取可用产品与版本列表...
+              </div>
+            </section>
+
+            <section class="card" aria-labelledby="samples-heading">
+              <div class="card-header">
+                <h2 id="samples-heading" class="card-title">示例提问</h2>
+                <span class="badge badge-neutral">点击填入</span>
+              </div>
+              <p class="card-desc">以下仅填入输入框，提交后由真实后端检索并返回结果。</p>
+              <div class="sample-list" id="sample-questions">
+                <button type="button" class="sample-btn" data-question="Is distutils removed or supported?">
+                  distutils 模块在不同版本是否仍受支持？
+                </button>
+                <button type="button" class="sample-btn" data-question="Does sqlite3 support autocommit?">
+                  sqlite3 是否支持 autocommit 配置项？
+                </button>
+                <button type="button" class="sample-btn" data-question="Is distutils supported?" data-clear-version="true">
+                  不指定版本问 distutils（触发追问 + 冲突提示）
+                </button>
+                <button type="button" class="sample-btn" data-question="quantum entanglement warpdrive">
+                  无依据问题（验证拒绝编造与不足提示）
+                </button>
+              </div>
+            </section>
+
+            <section class="card" aria-labelledby="corpus-overview-heading">
+              <div class="card-header">
+                <h2 id="corpus-overview-heading" class="card-title">当前文档概况</h2>
+                <button type="button" class="link-btn" id="btn-jump-docs">管理文档</button>
+              </div>
+              <div id="corpus-overview-body" class="overview-body">
+                正在统计已导入文档...
+              </div>
+            </section>
+          </aside>
+
+          <div class="qa-main">
+            <section class="card ask-card" aria-labelledby="ask-heading">
+              <div class="card-header">
+                <h2 id="ask-heading" class="card-title">向指定版本文档提问</h2>
+                <button type="button" class="btn-ghost btn-sm" id="btn-clear-history" hidden>清空本次记录</button>
+              </div>
+
+              <form id="ask-form" novalidate>
+                <div class="field">
+                  <label for="question-input">问题内容</label>
+                  <span id="question-hint" class="hint">按 Ctrl + Enter 快速提交；回答将附带可核验的原文证据编号</span>
+                  <textarea
+                    id="question-input"
+                    name="question"
+                    rows="3"
+                    required
+                    placeholder="例如：在 Python 3.12 中 distutils 是否还可以导入？"
+                    aria-describedby="question-hint"
+                    data-error="question-error"
+                  ></textarea>
+                  <div id="question-error" class="error-msg">
+                    <span role="img" aria-label="错误">!</span> 请输入要查询的技术问题。
+                  </div>
+                </div>
+
+                <div class="ask-actions">
+                  <div class="ask-scope-preview" id="ask-scope-preview">检索范围：待选择</div>
+                  <button type="submit" class="btn-primary" id="btn-ask-submit">
+                    提交提问
+                  </button>
+                </div>
+              </form>
+            </section>
+
+            <div class="inline-alert" id="ask-error-alert" role="alert" hidden>
+              <div>
+                <strong>请求失败：</strong>
+                <span id="ask-error-text"></span>
+              </div>
+              <button type="button" class="btn-ghost btn-sm" id="btn-retry-ask">重试</button>
+            </div>
+
+            <div class="loading-card" id="ask-loading-card" role="status" hidden>
+              <div class="spinner" aria-hidden="true"></div>
+              <div>
+                <div class="loading-title">正在按版本范围检索并整理答案...</div>
+                <div class="loading-sub" id="ask-loading-detail">请稍候，系统正在验证对应版本的原文证据。</div>
+              </div>
+            </div>
+
+            <section class="qa-stream" id="qa-stream" aria-label="问答结果记录">
+              <div class="empty-state card" id="qa-empty-state">
+                <h3>尚未发起提问</h3>
+                <p>在左侧选择产品与版本，或保留“不指定版本”体验跨版本差异追问。每次回答都会展示状态、模式、冲突提示与可追溯原文证据。</p>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- 文档管理视图 -->
+      <section id="view-docs" class="view-panel" aria-label="文档管理" hidden>
+        <div class="docs-layout">
+          <section class="card docs-form-card" aria-labelledby="import-heading">
+            <div class="card-header">
+              <h2 id="import-heading" class="card-title">导入用户文档</h2>
+              <span class="badge badge-info">kind: user</span>
+            </div>
+            <p class="card-desc">导入的新文档会写入指定产品与版本隔离空间，并自动刷新目录与列表。</p>
+
+            <form id="doc-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="doc-product">产品标识 *</label>
+                  <span id="doc-product-hint" class="hint">例如 Python（建议与现有产品保持一致）</span>
+                  <input
+                    type="text"
+                    id="doc-product"
+                    name="product"
+                    list="product-datalist"
+                    required
+                    placeholder="Python"
+                    aria-describedby="doc-product-hint"
+                    data-error="doc-product-error"
+                  >
+                  <div id="doc-product-error" class="error-msg">
+                    <span role="img" aria-label="错误">!</span> 请填写产品标识。
+                  </div>
+                  <datalist id="product-datalist"></datalist>
+                </div>
+
+                <div class="field">
+                  <label for="doc-version">版本号 *</label>
+                  <span id="doc-version-hint" class="hint">例如 3.11 或 3.12</span>
+                  <input
+                    type="text"
+                    id="doc-version"
+                    name="version"
+                    required
+                    placeholder="3.12"
+                    aria-describedby="doc-version-hint"
+                    data-error="doc-version-error"
+                  >
+                  <div id="doc-version-error" class="error-msg">
+                    <span role="img" aria-label="错误">!</span> 请填写版本号。
+                  </div>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="doc-title">文档标题 *</label>
+                <span id="doc-title-hint" class="hint">用于展示在文档列表和原文证据卡片中</span>
+                <input
+                  type="text"
+                  id="doc-title"
+                  name="title"
+                  required
+                  placeholder="例如：Python 3.12 sqlite3 变更补充说明"
+                  aria-describedby="doc-title-hint"
+                  data-error="doc-title-error"
+                >
+                <div id="doc-title-error" class="error-msg">
+                  <span role="img" aria-label="错误">!</span> 请填写文档标题。
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="doc-source-url">来源链接（可选）</label>
+                <span id="doc-url-hint" class="hint">以 http:// 或 https:// 开头的公开文档地址</span>
+                <input
+                  type="url"
+                  id="doc-source-url"
+                  name="source_url"
+                  placeholder="https://docs.python.org/3.12/library/sqlite3.html"
+                  aria-describedby="doc-url-hint"
+                  data-error="doc-url-error"
+                >
+                <div id="doc-url-error" class="error-msg">
+                  <span role="img" aria-label="错误">!</span> 请输入有效的 http:// 或 https:// 网址，或留空。
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="doc-text">文档正文 *</label>
+                <span id="doc-text-hint" class="hint">系统会自动切分为可追溯的原文片段</span>
+                <textarea
+                  id="doc-text"
+                  name="text"
+                  rows="7"
+                  required
+                  placeholder="粘贴需要纳入版本知识库的文档纯文本..."
+                  aria-describedby="doc-text-hint"
+                  data-error="doc-text-error"
+                ></textarea>
+                <div id="doc-text-error" class="error-msg">
+                  <span role="img" aria-label="错误">!</span> 请填写文档正文内容。
+                </div>
+              </div>
+
+              <div class="form-feedback" id="doc-form-feedback" role="status" hidden></div>
+
+              <div class="form-actions">
+                <button type="reset" class="btn-ghost" id="btn-doc-reset">重置表单</button>
+                <button type="submit" class="btn-primary" id="btn-doc-submit">导入文档</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="card docs-list-card" aria-labelledby="docs-list-heading">
+            <div class="card-header">
+              <div>
+                <h2 id="docs-list-heading" class="card-title">已入库文档列表</h2>
+                <p class="card-desc" id="docs-list-summary">正在加载文档...</p>
+              </div>
+              <button type="button" class="btn-ghost btn-sm" id="btn-reload-docs">重新加载</button>
+            </div>
+
+            <div class="docs-filters">
+              <label class="sr-only" for="filter-product">按产品筛选</label>
+              <select id="filter-product">
+                <option value="">全部产品</option>
+              </select>
+
+              <label class="sr-only" for="filter-version">按版本筛选</label>
+              <select id="filter-version">
+                <option value="">全部版本</option>
+              </select>
+
+              <label class="sr-only" for="filter-kind">按来源类型筛选</label>
+              <select id="filter-kind">
+                <option value="">全部类型</option>
+              </select>
+
+              <label class="sr-only" for="filter-keyword">关键词搜索</label>
+              <input type="search" id="filter-keyword" placeholder="按标题、版本或来源筛选...">
+            </div>
+
+            <div class="inline-alert" id="docs-error-alert" role="alert" hidden>
+              <div>
+                <strong>文档加载失败：</strong>
+                <span id="docs-error-text"></span>
+              </div>
+              <button type="button" class="btn-ghost btn-sm" id="btn-retry-docs">重试</button>
+            </div>
+
+            <div class="loading-inline" id="docs-loading" role="status" hidden>
+              <div class="spinner spinner-sm" aria-hidden="true"></div>
+              <span>正在读取文档列表...</span>
+            </div>
+
+            <div id="docs-list-container" class="docs-list"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 原文证据详情弹窗（原生 <dialog>，遵循 Modern Web Guidance） -->
+  <dialog id="evidence-dialog" class="evidence-dialog" closedby="any" aria-labelledby="evidence-dialog-title">
+    <div class="dialog-header">
+      <h1 id="evidence-dialog-title" class="dialog-title">原文证据详情</h1>
+      <form method="dialog">
+        <button type="submit" value="close" class="btn-ghost btn-sm" autofocus aria-label="关闭原文详情弹窗">
+          关闭
+        </button>
+      </form>
+    </div>
+
+    <div class="dialog-body" id="evidence-dialog-body">
+      <div class="loading-inline" id="evidence-dialog-loading" role="status" hidden>
+        <div class="spinner spinner-sm" aria-hidden="true"></div>
+        <span>正在从后端读取原文证据...</span>
+      </div>
+
+      <div class="inline-alert" id="evidence-dialog-error" role="alert" hidden>
+        <div>
+          <strong>读取证据失败：</strong>
+          <span id="evidence-dialog-error-text"></span>
+        </div>
+        <button type="button" class="btn-ghost btn-sm" id="btn-retry-evidence">重试</button>
+      </div>
+
+      <div id="evidence-dialog-content" hidden>
+        <div class="evidence-meta-grid" id="evidence-dialog-meta"></div>
+        <div class="evidence-source-row" id="evidence-dialog-source" hidden></div>
+        <div class="evidence-fulltext-label">数据库保存原文片段</div>
+        <pre class="evidence-fulltext" id="evidence-dialog-text"></pre>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

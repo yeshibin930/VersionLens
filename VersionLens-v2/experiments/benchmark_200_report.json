@@ -1,0 +1,1390 @@
+{
+  "benchmark_file": "benchmark_200.json",
+  "benchmark_sha256": "b451a0512293f363f79fb1fd6c70cd820ababc3ca8f700ae91d761f9126a90dd",
+  "corpus": {
+    "documents": 33,
+    "total_chunks": 3089,
+    "chunks_by_scope": {
+      "Django 4.2": 150,
+      "Django 5.0": 148,
+      "Django 5.1": 147,
+      "NumPy 1.26": 43,
+      "NumPy 2.0": 40,
+      "Python 3.11": 831,
+      "Python 3.12": 878,
+      "Python 3.13": 852
+    }
+  },
+  "arms": {
+    "A": {
+      "summary": {
+        "correct": 48,
+        "total": 210,
+        "accuracy": 0.2286,
+        "conflict_tp_fp_fn": [
+          0,
+          0,
+          40
+        ],
+        "conflict_precision": null,
+        "conflict_recall": 0.0,
+        "conflict_f1": 0.0,
+        "over_clarification": [
+          0,
+          20
+        ],
+        "citation_grounded": [
+          183,
+          183
+        ],
+        "mean_ms": 2184.96,
+        "by_category": {
+          "version_scoped_fact": {
+            "correct": 4,
+            "total": 55,
+            "accuracy": 0.0727
+          },
+          "param_existence_positive": {
+            "correct": 3,
+            "total": 30,
+            "accuracy": 0.1
+          },
+          "param_existence_negative": {
+            "correct": 0,
+            "total": 30,
+            "accuracy": 0.0
+          },
+          "conflict_param_addition": {
+            "correct": 0,
+            "total": 25,
+            "accuracy": 0.0
+          },
+          "conflict_support_status": {
+            "correct": 0,
+            "total": 15,
+            "accuracy": 0.0
+          },
+          "version_invariant_no_overclarify": {
+            "correct": 14,
+            "total": 20,
+            "accuracy": 0.7
+          },
+          "unanswerable_hard_and_ood": {
+            "correct": 27,
+            "total": 35,
+            "accuracy": 0.7714
+          }
+        },
+        "by_product": {
+          "Python": {
+            "correct": 23,
+            "total": 154,
+            "accuracy": 0.1494
+          },
+          "Django": {
+            "correct": 8,
+            "total": 19,
+            "accuracy": 0.4211
+          },
+          "NumPy": {
+            "correct": 17,
+            "total": 37,
+            "accuracy": 0.4595
+          }
+        }
+      },
+      "failures": [
+        {
+          "id": "VL-001",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3105.59
+        },
+        {
+          "id": "VL-002",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 2951.66
+        },
+        {
+          "id": "VL-003",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3266.77
+        },
+        {
+          "id": "VL-004",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3805.31
+        },
+        {
+          "id": "VL-005",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3185.51
+        },
+        {
+          "id": "VL-006",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3328.68
+        },
+        {
+          "id": "VL-007",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3046.69
+        },
+        {
+          "id": "VL-008",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 2978.43
+        },
+        {
+          "id": "VL-009",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 2999.84
+        },
+        {
+          "id": "VL-010",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3077.27
+        },
+        {
+          "id": "VL-011",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3232.97
+        },
+        {
+          "id": "VL-012",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3603.54
+        },
+        {
+          "id": "VL-013",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3082.99
+        },
+        {
+          "id": "VL-014",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3371.75
+        },
+        {
+          "id": "VL-015",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3392.19
+        },
+        {
+          "id": "VL-016",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 4846.21
+        },
+        {
+          "id": "VL-017",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 4766.43
+        },
+        {
+          "id": "VL-018",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 4326.83
+        },
+        {
+          "id": "VL-019",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 3024.85
+        },
+        {
+          "id": "VL-020",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 2869.4
+        }
+      ]
+    },
+    "B": {
+      "summary": {
+        "correct": 145,
+        "total": 210,
+        "accuracy": 0.6905,
+        "conflict_tp_fp_fn": [
+          0,
+          0,
+          40
+        ],
+        "conflict_precision": null,
+        "conflict_recall": 0.0,
+        "conflict_f1": 0.0,
+        "over_clarification": [
+          0,
+          20
+        ],
+        "citation_grounded": [
+          181,
+          181
+        ],
+        "mean_ms": 28.64,
+        "by_category": {
+          "version_scoped_fact": {
+            "correct": 39,
+            "total": 55,
+            "accuracy": 0.7091
+          },
+          "param_existence_positive": {
+            "correct": 30,
+            "total": 30,
+            "accuracy": 1.0
+          },
+          "param_existence_negative": {
+            "correct": 30,
+            "total": 30,
+            "accuracy": 1.0
+          },
+          "conflict_param_addition": {
+            "correct": 0,
+            "total": 25,
+            "accuracy": 0.0
+          },
+          "conflict_support_status": {
+            "correct": 0,
+            "total": 15,
+            "accuracy": 0.0
+          },
+          "version_invariant_no_overclarify": {
+            "correct": 18,
+            "total": 20,
+            "accuracy": 0.9
+          },
+          "unanswerable_hard_and_ood": {
+            "correct": 28,
+            "total": 35,
+            "accuracy": 0.8
+          }
+        },
+        "by_product": {
+          "Python": {
+            "correct": 102,
+            "total": 154,
+            "accuracy": 0.6623
+          },
+          "Django": {
+            "correct": 12,
+            "total": 19,
+            "accuracy": 0.6316
+          },
+          "NumPy": {
+            "correct": 31,
+            "total": 37,
+            "accuracy": 0.8378
+          }
+        }
+      },
+      "failures": [
+        {
+          "id": "VL-026",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 18.27
+        },
+        {
+          "id": "VL-027",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 18.29
+        },
+        {
+          "id": "VL-030",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 32.41
+        },
+        {
+          "id": "VL-031",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 26.73
+        },
+        {
+          "id": "VL-032",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 22.19
+        },
+        {
+          "id": "VL-033",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 22.69
+        },
+        {
+          "id": "VL-034",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 22.83
+        },
+        {
+          "id": "VL-035",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 22.27
+        },
+        {
+          "id": "VL-038",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 19.84
+        },
+        {
+          "id": "VL-039",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 19.91
+        },
+        {
+          "id": "VL-041",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 24.59
+        },
+        {
+          "id": "VL-042",
+          "category": "version_scoped_fact",
+          "product": "Django",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 140.5
+        },
+        {
+          "id": "VL-043",
+          "category": "version_scoped_fact",
+          "product": "Django",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 135.62
+        },
+        {
+          "id": "VL-044",
+          "category": "version_scoped_fact",
+          "product": "Django",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 172.02
+        },
+        {
+          "id": "VL-051",
+          "category": "version_scoped_fact",
+          "product": "Django",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 20.14
+        },
+        {
+          "id": "VL-055",
+          "category": "version_scoped_fact",
+          "product": "NumPy",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 14.53
+        },
+        {
+          "id": "VL-116",
+          "category": "conflict_param_addition",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": true,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 22.32
+        },
+        {
+          "id": "VL-117",
+          "category": "conflict_param_addition",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": true,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 21.82
+        },
+        {
+          "id": "VL-118",
+          "category": "conflict_param_addition",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": true,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 22.37
+        },
+        {
+          "id": "VL-119",
+          "category": "conflict_param_addition",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": false,
+          "predicted_conflict": false,
+          "expected_conflict": true,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 21.89
+        }
+      ]
+    },
+    "C": {
+      "summary": {
+        "correct": 179,
+        "total": 210,
+        "accuracy": 0.8524,
+        "conflict_tp_fp_fn": [
+          40,
+          2,
+          0
+        ],
+        "conflict_precision": 0.9524,
+        "conflict_recall": 1.0,
+        "conflict_f1": 0.9756,
+        "over_clarification": [
+          1,
+          20
+        ],
+        "citation_grounded": [
+          181,
+          181
+        ],
+        "mean_ms": 41.78,
+        "by_category": {
+          "version_scoped_fact": {
+            "correct": 39,
+            "total": 55,
+            "accuracy": 0.7091
+          },
+          "param_existence_positive": {
+            "correct": 30,
+            "total": 30,
+            "accuracy": 1.0
+          },
+          "param_existence_negative": {
+            "correct": 30,
+            "total": 30,
+            "accuracy": 1.0
+          },
+          "conflict_param_addition": {
+            "correct": 25,
+            "total": 25,
+            "accuracy": 1.0
+          },
+          "conflict_support_status": {
+            "correct": 11,
+            "total": 15,
+            "accuracy": 0.7333
+          },
+          "version_invariant_no_overclarify": {
+            "correct": 16,
+            "total": 20,
+            "accuracy": 0.8
+          },
+          "unanswerable_hard_and_ood": {
+            "correct": 28,
+            "total": 35,
+            "accuracy": 0.8
+          }
+        },
+        "by_product": {
+          "Python": {
+            "correct": 133,
+            "total": 154,
+            "accuracy": 0.8636
+          },
+          "Django": {
+            "correct": 12,
+            "total": 19,
+            "accuracy": 0.6316
+          },
+          "NumPy": {
+            "correct": 34,
+            "total": 37,
+            "accuracy": 0.9189
+          }
+        }
+      },
+      "failures": [
+        {
+          "id": "VL-026",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 16.62
+        },
+        {
+          "id": "VL-027",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 18.06
+        },
+        {
+          "id": "VL-030",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 17.91
+        },
+        {
+          "id": "VL-031",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 17.99
+        },
+        {
+          "id": "VL-032",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 21.88
+        },
+        {
+          "id": "VL-033",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 19.57
+        },
+        {
+          "id": "VL-034",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 22.2
+        },
+        {
+          "id": "VL-035",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 39.04
+        },
+        {
+          "id": "VL-038",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 18.59
+        },
+        {
+          "id": "VL-039",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 17.12
+        },
+        {
+          "id": "VL-041",
+          "category": "version_scoped_fact",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 20.85
+        },
+        {
+          "id": "VL-042",
+          "category": "version_scoped_fact",
+          "product": "Django",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 154.52
+        },
+        {
+          "id": "VL-043",
+          "category": "version_scoped_fact",
+          "product": "Django",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 316.49
+        },
+        {
+          "id": "VL-044",
+          "category": "version_scoped_fact",
+          "product": "Django",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 162.28
+        },
+        {
+          "id": "VL-051",
+          "category": "version_scoped_fact",
+          "product": "Django",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 33.51
+        },
+        {
+          "id": "VL-055",
+          "category": "version_scoped_fact",
+          "product": "NumPy",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": false,
+          "expected_conflict": false,
+          "over_clarified": false,
+          "status_turn1": "answered",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 15.37
+        },
+        {
+          "id": "VL-147",
+          "category": "conflict_support_status",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": true,
+          "expected_conflict": true,
+          "over_clarified": false,
+          "status_turn1": "clarify",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 91.14
+        },
+        {
+          "id": "VL-148",
+          "category": "conflict_support_status",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": true,
+          "expected_conflict": true,
+          "over_clarified": false,
+          "status_turn1": "clarify",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 76.16
+        },
+        {
+          "id": "VL-149",
+          "category": "conflict_support_status",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": true,
+          "expected_conflict": true,
+          "over_clarified": false,
+          "status_turn1": "clarify",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 74.95
+        },
+        {
+          "id": "VL-155",
+          "category": "conflict_support_status",
+          "product": "Python",
+          "ok": false,
+          "grounded": true,
+          "version_clean": true,
+          "predicted_conflict": true,
+          "expected_conflict": true,
+          "over_clarified": false,
+          "status_turn1": "clarify",
+          "status_final": "answered",
+          "mode": "extractive",
+          "ms": 85.54
+        }
+      ]
+    }
+  },
+  "retrieval_ablation": {
+    "bm25": {
+      "correct": 174,
+      "total": 210,
+      "accuracy": 0.8286,
+      "conflict_tp_fp_fn": [
+        40,
+        3,
+        0
+      ],
+      "conflict_precision": 0.9302,
+      "conflict_recall": 1.0,
+      "conflict_f1": 0.9638,
+      "over_clarification": [
+        1,
+        20
+      ],
+      "citation_grounded": [
+        181,
+        181
+      ],
+      "mean_ms": 34.65,
+      "by_category": {
+        "version_scoped_fact": {
+          "correct": 36,
+          "total": 55,
+          "accuracy": 0.6545
+        },
+        "param_existence_positive": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "param_existence_negative": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "conflict_param_addition": {
+          "correct": 25,
+          "total": 25,
+          "accuracy": 1.0
+        },
+        "conflict_support_status": {
+          "correct": 10,
+          "total": 15,
+          "accuracy": 0.6667
+        },
+        "version_invariant_no_overclarify": {
+          "correct": 16,
+          "total": 20,
+          "accuracy": 0.8
+        },
+        "unanswerable_hard_and_ood": {
+          "correct": 27,
+          "total": 35,
+          "accuracy": 0.7714
+        }
+      },
+      "by_product": {
+        "Python": {
+          "correct": 128,
+          "total": 154,
+          "accuracy": 0.8312
+        },
+        "Django": {
+          "correct": 12,
+          "total": 19,
+          "accuracy": 0.6316
+        },
+        "NumPy": {
+          "correct": 34,
+          "total": 37,
+          "accuracy": 0.9189
+        }
+      }
+    },
+    "vector": {
+      "correct": 176,
+      "total": 210,
+      "accuracy": 0.8381,
+      "conflict_tp_fp_fn": [
+        36,
+        2,
+        4
+      ],
+      "conflict_precision": 0.9474,
+      "conflict_recall": 0.9,
+      "conflict_f1": 0.9231,
+      "over_clarification": [
+        0,
+        20
+      ],
+      "citation_grounded": [
+        179,
+        179
+      ],
+      "mean_ms": 39.27,
+      "by_category": {
+        "version_scoped_fact": {
+          "correct": 33,
+          "total": 55,
+          "accuracy": 0.6
+        },
+        "param_existence_positive": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "param_existence_negative": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "conflict_param_addition": {
+          "correct": 25,
+          "total": 25,
+          "accuracy": 1.0
+        },
+        "conflict_support_status": {
+          "correct": 10,
+          "total": 15,
+          "accuracy": 0.6667
+        },
+        "version_invariant_no_overclarify": {
+          "correct": 18,
+          "total": 20,
+          "accuracy": 0.9
+        },
+        "unanswerable_hard_and_ood": {
+          "correct": 30,
+          "total": 35,
+          "accuracy": 0.8571
+        }
+      },
+      "by_product": {
+        "Python": {
+          "correct": 131,
+          "total": 154,
+          "accuracy": 0.8506
+        },
+        "Django": {
+          "correct": 11,
+          "total": 19,
+          "accuracy": 0.5789
+        },
+        "NumPy": {
+          "correct": 34,
+          "total": 37,
+          "accuracy": 0.9189
+        }
+      }
+    },
+    "hybrid": {
+      "correct": 179,
+      "total": 210,
+      "accuracy": 0.8524,
+      "conflict_tp_fp_fn": [
+        40,
+        2,
+        0
+      ],
+      "conflict_precision": 0.9524,
+      "conflict_recall": 1.0,
+      "conflict_f1": 0.9756,
+      "over_clarification": [
+        1,
+        20
+      ],
+      "citation_grounded": [
+        181,
+        181
+      ],
+      "mean_ms": 39.68,
+      "by_category": {
+        "version_scoped_fact": {
+          "correct": 39,
+          "total": 55,
+          "accuracy": 0.7091
+        },
+        "param_existence_positive": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "param_existence_negative": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "conflict_param_addition": {
+          "correct": 25,
+          "total": 25,
+          "accuracy": 1.0
+        },
+        "conflict_support_status": {
+          "correct": 11,
+          "total": 15,
+          "accuracy": 0.7333
+        },
+        "version_invariant_no_overclarify": {
+          "correct": 16,
+          "total": 20,
+          "accuracy": 0.8
+        },
+        "unanswerable_hard_and_ood": {
+          "correct": 28,
+          "total": 35,
+          "accuracy": 0.8
+        }
+      },
+      "by_product": {
+        "Python": {
+          "correct": 133,
+          "total": 154,
+          "accuracy": 0.8636
+        },
+        "Django": {
+          "correct": 12,
+          "total": 19,
+          "accuracy": 0.6316
+        },
+        "NumPy": {
+          "correct": 34,
+          "total": 37,
+          "accuracy": 0.9189
+        }
+      }
+    }
+  }
+}

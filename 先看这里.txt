@@ -1,0 +1,10 @@
+﻿VersionLens 使用说明
+Windows x64，需 Python 3.12，运行本地模型还需 Node.js 24。已附应用依赖和本地模型，请保留完整文件夹。
+双击一个入口，等窗口显示服务启动后，在浏览器打开对应网址。关闭窗口即可停止。端口被旧版占用时，请先关闭旧服务。
+
+offline.cmd  http://127.0.0.1:23652/  离线检索，适合快速演示
+local.cmd    http://127.0.0.1:23653/  本地 Qwen，首次生成需稍等
+cloud.cmd    http://127.0.0.1:23654/  云端 qwen-plus，会发送问题和相关原文，可能计费。本机可沿用原密钥库位置，换机需自行配置环境变量 VERSIONLENS_MODEL_API_KEY。
+
+试问：Is distutils supported? 不指定版本，查看差异后选择 3.12，再点开原文。
+源码、语料、说明和实验分别见 VersionLens-v2 下的 backend / frontend、data、docs 和 experiments。首次启动自动建库，各模式数据独立。分享时请用原始压缩包，避免带出运行后的问答数据。

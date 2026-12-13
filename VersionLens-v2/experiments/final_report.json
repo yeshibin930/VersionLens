@@ -1,0 +1,1070 @@
+{
+  "model": "extractive",
+  "calls": 0,
+  "cost": 0,
+  "top_k": 6,
+  "sha256": {
+    "experiments\\final.json": "50862cb67f77a5ed5741cc3d2ecd2b82306d4aaf21766bbd9d2dbb2da76c0f97",
+    "data\\source_manifest.json": "eea9cf63cfef661957572866980a30ecdbf5bf92924e93fad05c4188b1bcaf8e",
+    "backend\\core\\answer.py": "2e836b7ff6898c8ad858cafb12d49c3fdc81435fdd6bbcf70a5020ddf291eb31",
+    "backend\\core\\config.py": "254ed4f1aec4811e4d1ac40e14c81b0b1abaccc4f41b14252cb210a6033e5a23",
+    "backend\\core\\db.py": "326a12e2e51fcc5d4c78e3719b5f82694555be897e0f790cbf99892bb64f4756",
+    "backend\\core\\facts.py": "06ebcee5179bddc69d1a24e455ab78ed41ac3f57970d15e4bc7b6e9b0a818cbf",
+    "backend\\core\\ingest.py": "919a19c559dbf4b3c62c4a2d4ac6108e2300f4698939598bbad11c194c55e599",
+    "backend\\core\\local_model.py": "e8ccad3da21d281388721ea782c188d13e0bf24681866950c94fb9aca46952df",
+    "backend\\core\\model.py": "332a6c62de2bb0fd0b4304a44609bd113fe4afe2ae0f440a4f798221001d46b2",
+    "backend\\core\\retrieval.py": "c7014174d6ad6c6059bfeb75ba81f054de9d62ce7396dd3fcf67a9565264bbf5",
+    "backend\\core\\textutil.py": "d344fd969f5db247989cbbed3d5b366ec85a1f21c9b949fd2f730b4a170780b6"
+  },
+  "results": {
+    "A": {
+      "summary": {
+        "correct": 2,
+        "total": 7,
+        "version": [
+          0,
+          4
+        ],
+        "conflict_tp_fp_fn": [
+          0,
+          0,
+          1
+        ],
+        "precision": null,
+        "recall": 0.0,
+        "quoted": [
+          5,
+          5
+        ],
+        "refused": 2,
+        "follow": 0,
+        "mean_task_ms": 3252.92
+      },
+      "rows": [
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_a6c956b645ee41c3",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\nSignature: iterdump() Return an iterator to dump the database as SQL source code.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_d746e5145dae4e0a",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: iterdump() Return an iterator to dump the database as SQL source code.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_871d7e45479544a2",
+                  "document_id": "doc_41862ce089b64bc2",
+                  "product": "Python",
+                  "version": "3.13",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: iterdump(*, filter=None)",
+                  "source_url": "https://docs.python.org/3.13/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_9747e8455c254ba0",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return None if no more data is available.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_b417aee36d724435",
+                  "document_id": "doc_8a2aad187d5f4b91",
+                  "product": "Python",
+                  "version": "3.13",
+                  "title": "datetime — Basic date and time types",
+                  "text": "localtime ( stamp - dst_diff )) return dt .",
+                  "source_url": "https://docs.python.org/3.13/library/datetime.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 3989.02
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_9714b607c46f41ac",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\nSignature: iterdump() Return an iterator to dump the database as SQL source code.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_6b83a99242bb4980",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: iterdump() Return an iterator to dump the database as SQL source code.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_31da0f8fbab246f6",
+                  "document_id": "doc_41862ce089b64bc2",
+                  "product": "Python",
+                  "version": "3.13",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: iterdump(*, filter=None)",
+                  "source_url": "https://docs.python.org/3.13/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_eac46802c0804c2b",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return None if no more data is available.",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_c315e8bf20dd4d47",
+                  "document_id": "doc_8a2aad187d5f4b91",
+                  "product": "Python",
+                  "version": "3.13",
+                  "title": "datetime — Basic date and time types",
+                  "text": "localtime ( stamp - dst_diff )) return dt .",
+                  "source_url": "https://docs.python.org/3.13/library/datetime.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 4020.46
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_dbad473b635b48c7",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\ncheck_same_thread ( bool ) – If True (default),\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_3b2ea4e404f0462d",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "check_same_thread ( bool ) – If True (default),",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_7ded9989cf044f93",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False, *, autocommit=sqlite3.LEGACY_TRANSACTION_CONTROL)",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_da841f4cb8624f53",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False)",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_dfe4ce46046e470c",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "connect ( database , timeout = 5.0 , detect_types = 0 , isolation_level = 'DEFERRED' , check_same_thread = True , factory = sqlite3.Connection , cached_statements = 128 , uri = False , * , autocommit = sqlite3.LEGACY_TRANSACTION_CONTROL )",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 3927.04
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_9c65650d09314561",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\ncheck_same_thread ( bool ) – If True (default),\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_42cd0b7a80984a50",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "check_same_thread ( bool ) – If True (default),",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_79248972b92644f2",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False, *, autocommit=sqlite3.LEGACY_TRANSACTION_CONTROL)",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_8242098a468e46bd",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False)",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_3953490bcc384e43",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "connect ( database , timeout = 5.0 , detect_types = 0 , isolation_level = 'DEFERRED' , check_same_thread = True , factory = sqlite3.Connection , cached_statements = 128 , uri = False , * , autocommit = sqlite3.LEGACY_TRANSACTION_CONTROL )",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 3909.37
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_776f0174cfde466d",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.11):\n\ndistutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_7e40dd00c39b43d4",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_b0f86b86f6a24e6c",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "For the benefits of packaging tool authors and users seeking a deeper understanding of the details of the current packaging and distribution system, the legacy distutils based user documentation and API reference remain available: Installing Python Modules (Legacy version) Distributing Python Modules (Legacy version)",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_fc370fae32ba457a",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "The last version of Python that provided the distutils module was Python 3.11 .",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_c10ae675a5e941e1",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "support for declaring project dependencies additional mechanisms for configuring which files to include in source releases (including plugins for integration with version control systems) the ability to declare project “entry points”, which can be used as the basis for application plugin systems the ability to automatically generate Windows command line executables at installation time rather than needing to prebuild them consistent behaviour across all supported Python versions The recommended pip installer runs all setup.py scripts with setuptools , even if the script itself only imports...",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 3632.51
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_75bec9b429ce4753",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.12 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 1663.99
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_0b9272c529994e99",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.11 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 1628.07
+            }
+          ]
+        }
+      ]
+    },
+    "B": {
+      "summary": {
+        "correct": 6,
+        "total": 7,
+        "version": [
+          4,
+          4
+        ],
+        "conflict_tp_fp_fn": [
+          0,
+          0,
+          1
+        ],
+        "precision": null,
+        "recall": 0.0,
+        "quoted": [
+          5,
+          5
+        ],
+        "refused": 2,
+        "follow": 0,
+        "mean_task_ms": 21.51
+      },
+      "rows": [
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_43c975a5b3ea4c24",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\nReturn an iterator to dump the database as SQL source code. Useful when saving an in-memory database for later restoration. Similar to the .dump command in the sqlite3 shell. Example: # Convert file example.db to SQL dump file dump.sql con = sqlite3 . connect ( 'example.db' ) with open ( 'dump.sql' , 'w' ) as f : for line in con . iterdump (): f . write ( ' %s \\n ' % line ) con . close () See also How to handle non-UTF-8 text encodings\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_bc116b0cfb514bc5",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return an iterator to dump the database as SQL source code. Useful when saving an in-memory database for later restoration. Similar to the .dump command in the sqlite3 shell. Example: # Convert file example.db to SQL dump file dump.sql con = sqlite3 . connect ( 'example.db' ) with open ( 'dump.sql' , 'w' ) as f : for line in con . iterdump (): f . write ( ' %s \\n ' % line ) con . close () See also How to handle non-UTF-8 text encodings",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 15.18
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_29937ce929f04e37",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\nReturn an iterator to dump the database as SQL source code. Useful when saving an in-memory database for later restoration. Similar to the .dump command in the sqlite3 shell. Example: # Convert file example.db to SQL dump file dump.sql con = sqlite3 . connect ( 'example.db' ) with open ( 'dump.sql' , 'w' ) as f : for line in con . iterdump (): f . write ( ' %s \\n ' % line ) con . close () See also How to handle non-UTF-8 text encodings\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_066da7b8f7254b15",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return an iterator to dump the database as SQL source code. Useful when saving an in-memory database for later restoration. Similar to the .dump command in the sqlite3 shell. Example: # Convert file example.db to SQL dump file dump.sql con = sqlite3 . connect ( 'example.db' ) with open ( 'dump.sql' , 'w' ) as f : for line in con . iterdump (): f . write ( ' %s \\n ' % line ) con . close () See also How to handle non-UTF-8 text encodings",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 19.0
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_0539ac65367340a7",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\ncheck_same_thread ( bool ) – If True (default),\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_3c52f295b4644964",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "check_same_thread ( bool ) – If True (default),",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_d90141adc9ce4629",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False, *, autocommit=sqlite3.LEGACY_TRANSACTION_CONTROL)",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_7a8813c2443b4ff1",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "connect ( database , timeout = 5.0 , detect_types = 0 , isolation_level = 'DEFERRED' , check_same_thread = True , factory = sqlite3.Connection , cached_statements = 128 , uri = False , * , autocommit = sqlite3.LEGACY_TRANSACTION_CONTROL )",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_ce6148e969f241ec",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "This attribute is set based on the default threading mode the underlying SQLite library is compiled with.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 31.13
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_79cd327381c84d99",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\nSignature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False)\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_178c490f04754cb8",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False)",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_1cade24055c54469",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "check_same_thread ( bool )",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_fb42a0cb1bb349c5",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "connect ( database , timeout = 5.0 , detect_types = 0 , isolation_level = 'DEFERRED' , check_same_thread = True , factory = sqlite3.Connection , cached_statements = 128 , uri = False )",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_e557fbf4c3f14a0f",
+                  "document_id": "doc_b396c9d0e4594d3a",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "Coroutines and Tasks",
+                  "text": "set_name ( value ) Set the name of the Task.",
+                  "source_url": "https://docs.python.org/3.11/library/asyncio-task.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 27.97
+            }
+          ]
+        },
+        {
+          "ok": false,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_b489a711aa5b41c8",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.12):\n\ndistutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_69f88a5875204675",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules Deprecated since version 3.10, removed in version 3.12.",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_430ad0dbfb43492a",
+                  "document_id": "doc_1be34e4e50ed4c8e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "Coroutines and Tasks",
+                  "text": "While waiting, new tasks may still be added to the group (for example, by passing tg into one of the coroutines and calling tg.create_task() in that coroutine).",
+                  "source_url": "https://docs.python.org/3.12/library/asyncio-task.html"
+                },
+                {
+                  "id": "ev_eaa05252f1644042",
+                  "document_id": "doc_1be34e4e50ed4c8e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "Coroutines and Tasks",
+                  "text": "Although its caller is still cancelled, so the “await” expression still raises a CancelledError .",
+                  "source_url": "https://docs.python.org/3.12/library/asyncio-task.html"
+                },
+                {
+                  "id": "ev_013c3b0397e546f3",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return an empty list if no more rows are available.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 27.87
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_917aa8cf37174237",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.12 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 15.81
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_6b274e5ef5c7428e",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.11 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 13.63
+            }
+          ]
+        }
+      ]
+    },
+    "C": {
+      "summary": {
+        "correct": 7,
+        "total": 7,
+        "version": [
+          4,
+          4
+        ],
+        "conflict_tp_fp_fn": [
+          1,
+          0,
+          0
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "quoted": [
+          5,
+          5
+        ],
+        "refused": 2,
+        "follow": 1,
+        "mean_task_ms": 26.82
+      },
+      "rows": [
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_93b6461d518b41bf",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\nReturn an iterator to dump the database as SQL source code. Useful when saving an in-memory database for later restoration. Similar to the .dump command in the sqlite3 shell. Example: # Convert file example.db to SQL dump file dump.sql con = sqlite3 . connect ( 'example.db' ) with open ( 'dump.sql' , 'w' ) as f : for line in con . iterdump (): f . write ( ' %s \\n ' % line ) con . close () See also How to handle non-UTF-8 text encodings\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_16bb9f42b4a8470c",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return an iterator to dump the database as SQL source code. Useful when saving an in-memory database for later restoration. Similar to the .dump command in the sqlite3 shell. Example: # Convert file example.db to SQL dump file dump.sql con = sqlite3 . connect ( 'example.db' ) with open ( 'dump.sql' , 'w' ) as f : for line in con . iterdump (): f . write ( ' %s \\n ' % line ) con . close () See also How to handle non-UTF-8 text encodings",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 16.08
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_080e54740d344872",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\nReturn an iterator to dump the database as SQL source code. Useful when saving an in-memory database for later restoration. Similar to the .dump command in the sqlite3 shell. Example: # Convert file example.db to SQL dump file dump.sql con = sqlite3 . connect ( 'example.db' ) with open ( 'dump.sql' , 'w' ) as f : for line in con . iterdump (): f . write ( ' %s \\n ' % line ) con . close () See also How to handle non-UTF-8 text encodings\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_727df581a64843ae",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Return an iterator to dump the database as SQL source code. Useful when saving an in-memory database for later restoration. Similar to the .dump command in the sqlite3 shell. Example: # Convert file example.db to SQL dump file dump.sql con = sqlite3 . connect ( 'example.db' ) with open ( 'dump.sql' , 'w' ) as f : for line in con . iterdump (): f . write ( ' %s \\n ' % line ) con . close () See also How to handle non-UTF-8 text encodings",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 17.09
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_af23f6b1cea34e00",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.12):\n\ncheck_same_thread ( bool ) – If True (default),\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_7d4968009dac45dd",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "check_same_thread ( bool ) – If True (default),",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_2c49e114da3c4a2e",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False, *, autocommit=sqlite3.LEGACY_TRANSACTION_CONTROL)",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_4470d208fa404724",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "connect ( database , timeout = 5.0 , detect_types = 0 , isolation_level = 'DEFERRED' , check_same_thread = True , factory = sqlite3.Connection , cached_statements = 128 , uri = False , * , autocommit = sqlite3.LEGACY_TRANSACTION_CONTROL )",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_c6d8ecef63f94f10",
+                  "document_id": "doc_e5dc891d2beb4653",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "This attribute is set based on the default threading mode the underlying SQLite library is compiled with.",
+                  "source_url": "https://docs.python.org/3.12/library/sqlite3.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 26.81
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_c238a27f1ee8464f",
+              "status": "answered",
+              "answer": "From the stored document \"sqlite3 — DB-API 2.0 interface for SQLite databases\" (Python 3.11):\n\nSignature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False)\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_55b283e206b04e4b",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "Signature: sqlite3.connect(database, timeout=5.0, detect_types=0, isolation_level='DEFERRED', check_same_thread=True, factory=sqlite3.Connection, cached_statements=128, uri=False)",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_e1df9179022a4208",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "check_same_thread ( bool )",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_e97ab9e0ab524c54",
+                  "document_id": "doc_a85bf93ac48b4c2d",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "sqlite3 — DB-API 2.0 interface for SQLite databases",
+                  "text": "connect ( database , timeout = 5.0 , detect_types = 0 , isolation_level = 'DEFERRED' , check_same_thread = True , factory = sqlite3.Connection , cached_statements = 128 , uri = False )",
+                  "source_url": "https://docs.python.org/3.11/library/sqlite3.html"
+                },
+                {
+                  "id": "ev_46f757e88b0b4e38",
+                  "document_id": "doc_b396c9d0e4594d3a",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "Coroutines and Tasks",
+                  "text": "set_name ( value ) Set the name of the Task.",
+                  "source_url": "https://docs.python.org/3.11/library/asyncio-task.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 27.75
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": true,
+          "turns": [
+            {
+              "request_id": "req_055e5737ede94ac1",
+              "status": "clarify",
+              "answer": "The answer differs between versions (Python: 3.11, 3.12). Pick the version you mean and I will answer strictly from that version's evidence.",
+              "product": "Python",
+              "version": null,
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_5de2ea66be714ee6",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "In particular, setuptools is an enhanced alternative to distutils that provides:",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_56879c9c8ba5449e",
+                  "document_id": "doc_514f6660d666409e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "The last version of Python that provided the distutils module was Python 3.11 .",
+                  "source_url": "https://docs.python.org/3.12/library/distutils.html"
+                },
+                {
+                  "id": "ev_3c9ea38fcb074ccd",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "For the benefits of packaging tool authors and users seeking a deeper understanding of the details of the current packaging and distribution system, the legacy distutils based user documentation and API reference remain available: Installing Python Modules (Legacy version) Distributing Python Modules (Legacy version)",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_5c6b88302883462c",
+                  "document_id": "doc_1be34e4e50ed4c8e",
+                  "product": "Python",
+                  "version": "3.12",
+                  "title": "Coroutines and Tasks",
+                  "text": "While waiting, new tasks may still be added to the group (for example, by passing tg into one of the coroutines and calling tg.create_task() in that coroutine).",
+                  "source_url": "https://docs.python.org/3.12/library/asyncio-task.html"
+                }
+              ],
+              "conflicts": [
+                {
+                  "type": "support",
+                  "description": "support fact 'distutils' has different values: deprecated (3.11, distutils — Building and installing Python modules); removed (3.12, distutils — Building and installing Python modules); unsupported (3.12, distutils — Building and installing Python modules)",
+                  "evidence_ids": [
+                    "ev_5de2ea66be714ee6",
+                    "ev_56879c9c8ba5449e"
+                  ]
+                }
+              ],
+              "mode": "extractive",
+              "ms": 55.07
+            },
+            {
+              "request_id": "req_951dc39dc64f4568",
+              "status": "answered",
+              "answer": "From the stored document \"distutils — Building and installing Python modules\" (Python 3.11):\n\ndistutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.\n (Extractive answer; no generative model was called.)",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [
+                {
+                  "id": "ev_be6f901b7102456a",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "distutils — Building and installing Python modules distutils is deprecated with removal planned for Python 3.12.",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_eaf876ef61c54ef9",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "For the benefits of packaging tool authors and users seeking a deeper understanding of the details of the current packaging and distribution system, the legacy distutils based user documentation and API reference remain available: Installing Python Modules (Legacy version) Distributing Python Modules (Legacy version)",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_ff9a23770bff4a57",
+                  "document_id": "doc_e86d62860749449f",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "distutils — Building and installing Python modules",
+                  "text": "support for declaring project dependencies additional mechanisms for configuring which files to include in source releases (including plugins for integration with version control systems) the ability to declare project “entry points”, which can be used as the basis for application plugin systems the ability to automatically generate Windows command line executables at installation time rather than needing to prebuild them consistent behaviour across all supported Python versions The recommended pip installer runs all setup.py scripts with setuptools , even if the script itself only imports...",
+                  "source_url": "https://docs.python.org/3.11/library/distutils.html"
+                },
+                {
+                  "id": "ev_08139e0a1129408a",
+                  "document_id": "doc_b396c9d0e4594d3a",
+                  "product": "Python",
+                  "version": "3.11",
+                  "title": "Coroutines and Tasks",
+                  "text": "While waiting, new tasks may still be added to the group (for example, by passing tg into one of the coroutines and calling tg.create_task() in that coroutine).",
+                  "source_url": "https://docs.python.org/3.11/library/asyncio-task.html"
+                }
+              ],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 21.83
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_070824e4f69f4a8a",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.12 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.12",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 11.09
+            }
+          ]
+        },
+        {
+          "ok": true,
+          "quoted": false,
+          "turns": [
+            {
+              "request_id": "req_bc2971b595b94b97",
+              "status": "insufficient",
+              "answer": "I could not find enough stored evidence in Python 3.11 to answer this. Try more specific terms, or upload the relevant version's document first. No citation was produced, to avoid fabrication.",
+              "product": "Python",
+              "version": "3.11",
+              "available_versions": [
+                "3.11",
+                "3.12",
+                "3.13"
+              ],
+              "evidence": [],
+              "conflicts": [],
+              "mode": "extractive",
+              "ms": 11.99
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
